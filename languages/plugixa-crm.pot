@@ -1,0 +1,5468 @@
+# Copyright (C) 2026 Plugixa
+# This file is distributed under the GPL-2.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: Plugixa CRM 1.0.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plugixa-crm\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-11T14:49:37+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: plugixa-crm\n"
+
+#. Plugin Name of the plugin
+#: plugixa-crm.php
+#: includes/Core/Admin/Admin.php:32
+#: includes/Core/Admin/Admin.php:33
+#: includes/Modules/Records/Services/PersonalData.php:356
+#: includes/Modules/Records/Services/PersonalData.php:370
+msgid "Plugixa CRM"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: plugixa-crm.php
+msgid "https://www.plugixa.com/plugins/plugixa-crm"
+msgstr ""
+
+#. Description of the plugin
+#: plugixa-crm.php
+msgid "A modular enterprise CRM for WordPress — accounts, contacts, leads, opportunities, activities and calendar, with a React admin application."
+msgstr ""
+
+#. Author of the plugin
+#: plugixa-crm.php
+msgid "Plugixa"
+msgstr ""
+
+#. Author URI of the plugin
+#: plugixa-crm.php
+msgid "https://plugixa.com"
+msgstr ""
+
+#: includes/Core/Admin/Admin.php:45
+#: includes/Core/Admin/Admin.php:46
+#: includes/Core/Admin/Strings.php:75
+#: includes/Modules/Dashboards/Module.php:66
+msgid "Dashboard"
+msgstr ""
+
+#: includes/Core/Admin/MigrationNotice.php:54
+msgid "Plugixa CRM could not finish setting up its database, so parts of it will not work."
+msgstr ""
+
+#: includes/Core/Admin/MigrationNotice.php:62
+msgid "The usual cause is a database user that is not allowed to create tables. Once that is put right, try again."
+msgstr ""
+
+#: includes/Core/Admin/MigrationNotice.php:63
+#: includes/Modules/Integrations/Strings.php:45
+msgid "Try again"
+msgstr ""
+
+#: includes/Core/Admin/MigrationNotice.php:75
+#: includes/Core/Http/RestController.php:197
+msgid "You are not allowed to do that."
+msgstr ""
+
+#. translators: 1: the part of the CRM that failed, e.g. "cases"; 2: the error message.
+#: includes/Core/Admin/MigrationNotice.php:99
+#, php-format
+msgid "Setting up %1$s failed: %2$s"
+msgstr ""
+
+#. translators: %s: one or more database table names.
+#: includes/Core/Admin/MigrationNotice.php:108
+#, php-format
+msgid "The table %s could not be created."
+msgstr ""
+
+#. translators: 1: one or more database table names; 2: the database's own error message.
+#: includes/Core/Admin/MigrationNotice.php:115
+#, php-format
+msgid "The table %1$s could not be created. The database said: %2$s"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:35
+#: includes/Core/Admin/Strings.php:167
+#: includes/Modules/Cases/Repositories/CaseRepository.php:86
+#: includes/Modules/Crm/Module.php:348
+#: includes/Modules/Crm/Module.php:404
+#: includes/Modules/Crm/Repositories/ContactRepository.php:84
+#: includes/Modules/Leads/Strings.php:61
+#: includes/Modules/Sales/Module.php:341
+#: includes/Modules/Sales/Repositories/OpportunityRepository.php:225
+msgid "Account"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:36
+#: includes/Modules/Crm/Module.php:323
+#: includes/Modules/Crm/Module.php:349
+msgid "Accounts"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:37
+msgid "Actions"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:38
+#: includes/Modules/AppManager/Strings.php:32
+#: includes/Modules/DocumentLibrary/Module.php:167
+#: includes/Modules/DocumentLibrary/Strings.php:32
+#: includes/Modules/EmailTemplates/Strings.php:41
+#: includes/Modules/LeadCapture/Strings.php:109
+msgid "Active"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:39
+#: includes/Modules/Notes/Strings.php:31
+msgid "Add"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:40
+msgid "Add a free-text line"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:41
+msgid "Add pipeline"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:42
+msgid "Add a product"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:43
+msgid "Add reminder"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:44
+msgid "Add stage"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:45
+msgid "Address"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:46
+#: includes/Modules/Calendar/Strings.php:45
+msgid "All day"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:47
+#: includes/Modules/Sales/Module.php:346
+#: includes/Modules/Sales/Repositories/OpportunityRepository.php:210
+msgid "Amount"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:48
+#: includes/Core/Admin/Strings.php:125
+msgid "Apply"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:49
+msgid "Assign"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:50
+msgid "Assign {count} records"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:51
+msgid "Assigned user"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:52
+#: includes/Modules/Documents/Module.php:67
+msgid "Attachments"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:53
+msgid "Attendees"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:54
+#: includes/Core/Admin/Strings.php:172
+#: includes/Core/Frontend/EmbedRenderer.php:131
+msgid "CRM"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:55
+#: includes/Modules/Calendar/Module.php:69
+#: includes/Modules/Calendar/Strings.php:69
+msgid "Calendar"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:56
+#: includes/Modules/Calls/Module.php:66
+#: includes/Modules/Calls/Module.php:219
+#: includes/Modules/Calls/Module.php:282
+msgid "Calls"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:57
+#: includes/Modules/Calendar/Strings.php:110
+msgid "Cancel"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:58
+#: includes/Modules/LeadCapture/Fields.php:103
+msgid "City"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:59
+msgid "Clear"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:60
+msgid "Clear search"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:61
+#: includes/Modules/Calendar/Strings.php:49
+#: includes/Modules/Calendar/Strings.php:50
+msgid "Close"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:62
+#: includes/Modules/Sales/Module.php:354
+#: includes/Modules/Sales/Repositories/OpportunityRepository.php:215
+msgid "Close date"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:63
+msgid "Coming up"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:64
+#: includes/Modules/LeadCapture/Fields.php:95
+#: includes/Modules/Leads/Module.php:262
+msgid "Company"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:65
+#: includes/Modules/Cases/Repositories/CaseRepository.php:92
+#: includes/Modules/Crm/Module.php:387
+#: includes/Modules/Leads/Strings.php:62
+msgid "Contact"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:66
+#: includes/Modules/Crm/Module.php:316
+#: includes/Modules/Crm/Module.php:388
+msgid "Contacts"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:67
+#: includes/Modules/LeadCapture/Fields.php:106
+msgid "Country"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:68
+msgid "Create"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:69
+#: includes/Core/Database/Repository.php:126
+#: includes/Modules/ImportExport/Services/Exporter.php:140
+#: includes/Modules/Records/Strings.php:31
+msgid "Created"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:70
+msgid "Currency"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:71
+msgid "Amounts are stored in this currency and every total is summed in it."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:72
+msgid "Currency rates"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:73
+msgid "What one unit of each currency is worth in your own. Leave a field empty and amounts in that currency are counted as they are, without conversion. When a rate changes, open deals are re-priced; won and lost deals keep the rate they closed at."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:74
+#: includes/Core/Admin/Strings.php:235
+msgid "Custom fields"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:76
+msgid "Add tab"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:77
+msgid "Add widget"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:78
+msgid "Nothing on this tab yet — every widget is on another tab. Remove one from there and it will be offered here."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:79
+msgid "Arrange"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:80
+msgid "more tabs"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:81
+msgid "Picking one replaces the dashboard you are looking at. You can rearrange it afterwards, and nothing you choose here affects anybody else."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:82
+msgid "Ready-made"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:83
+msgid "Nothing on it."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:84
+msgid "Remove tab"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:85
+msgid "Reset to the standard dashboard"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:86
+msgid "Change width"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:87
+msgid "Here is what is happening in your CRM."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:88
+msgid "Tab"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:89
+msgid "Nothing on this tab yet."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:90
+msgid "Tab name"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:91
+#: includes/Modules/Email/Strings.php:60
+msgid "Use a template"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:92
+msgid "Date format"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:93
+msgid "deals"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:94
+msgid "Delete"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:95
+msgid "Delete permanently"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:96
+#: includes/Modules/Calendar/Strings.php:57
+#: includes/Modules/Cases/Module.php:344
+msgid "Description"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:97
+msgid "Disc %"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:98
+msgid "Do not call"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:99
+msgid "Done"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:100
+#: includes/Modules/Tasks/Module.php:294
+msgid "Due"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:101
+msgid "15m"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:102
+msgid "1h"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:103
+msgid "2h"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:104
+msgid "30m"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:105
+msgid "Duration"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:106
+msgid "Edit"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:107
+#: includes/Core/Admin/Strings.php:336
+#: includes/Modules/Crm/Module.php:372
+#: includes/Modules/Crm/Module.php:409
+#: includes/Modules/Crm/Repositories/ContactRepository.php:95
+#: includes/Modules/Email/Module.php:236
+#: includes/Modules/LeadCapture/Fields.php:97
+#: includes/Modules/LeadCapture/Strings.php:102
+#: includes/Modules/Leads/Module.php:266
+#: includes/Modules/Leads/Repositories/LeadRepository.php:108
+msgid "Email"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:108
+#: includes/Modules/Calendar/Strings.php:82
+#: includes/Modules/Calls/Module.php:305
+#: includes/Modules/Meetings/Module.php:308
+msgid "Ends"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:109
+msgid "Development"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:110
+msgid "Local"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:111
+msgid "This is not the live site"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:112
+msgid "Staging"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:113
+msgid "Example content"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:114
+msgid "Nothing to restore — every example is already there."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:115
+msgid "All {total} examples are present."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:116
+msgid "A worked example of every template type, installed with the CRM. They are ordinary records — rename them, rewrite them, or delete the ones you do not want."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:117
+msgid "{missing} of {total} are missing."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:118
+msgid "{missing} of {total} missing"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:119
+msgid "{count} present"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:120
+msgid "Only a site administrator can restore the examples."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:121
+msgid "{count} examples restored."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:122
+msgid "That file is too big."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:123
+#: includes/Modules/LeadCapture/Strings.php:61
+msgid "Add a field"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:124
+msgid "— Any —"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:126
+msgid "Change comparison"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:127
+msgid "Clear all"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:128
+msgid "From"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:129
+msgid "is empty"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:130
+msgid "is not empty"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:131
+msgid "Remove filter"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:132
+msgid "Reset"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:133
+#: includes/Core/Admin/Strings.php:357
+msgid "To"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:134
+msgid "Filters"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:135
+msgid "No filters yet. Add a field to narrow this list."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:136
+#: includes/Modules/Crm/Module.php:392
+#: includes/Modules/LeadCapture/Fields.php:93
+#: includes/Modules/Leads/Module.php:254
+msgid "First name"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:137
+msgid "Full form"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:138
+msgid "Full screen"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:139
+msgid "Exit full screen"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:140
+msgid "Good afternoon"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:141
+msgid "Good evening"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:142
+msgid "Good morning"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:143
+msgid "scoring 70+"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:144
+#: includes/Modules/Crm/Module.php:368
+#: includes/Modules/Crm/Repositories/AccountRepository.php:88
+#: includes/Modules/LeadCapture/Fields.php:100
+msgid "Industry"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:145
+msgid "New deals land here"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:146
+msgid "Item"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:147
+#: includes/Modules/Crm/Module.php:400
+#: includes/Modules/LeadCapture/Fields.php:96
+msgid "Job title"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:148
+msgid "fallback"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:149
+#: includes/Modules/Crm/Module.php:396
+#: includes/Modules/LeadCapture/Fields.php:94
+#: includes/Modules/Leads/Module.php:258
+msgid "Last name"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:150
+#: includes/Modules/Leads/Module.php:66
+#: includes/Modules/Leads/Module.php:176
+#: includes/Modules/Leads/Module.php:250
+msgid "Leads"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:151
+msgid "Total"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:152
+msgid "literal"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:153
+msgid "This could not be loaded"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:154
+msgid "Loading…"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:155
+msgid "lost — closes the deal"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:156
+msgid "Make this the default"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:157
+#: includes/Modules/Meetings/Module.php:68
+#: includes/Modules/Meetings/Module.php:224
+#: includes/Modules/Meetings/Module.php:286
+msgid "Meetings"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:158
+msgid "Menu"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:159
+#: includes/Modules/LeadCapture/Fields.php:101
+msgid "Message"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:160
+#: includes/Core/Database/Repository.php:131
+msgid "Modified"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:161
+msgid "Move down"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:162
+msgid "Move left"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:163
+msgid "Move right"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:164
+msgid "Move up"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:165
+msgid "{count} selected"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:166
+#: includes/Modules/Crm/Module.php:353
+#: includes/Modules/DocumentLibrary/Module.php:155
+#: includes/Modules/EmailTemplates/Module.php:133
+#: includes/Modules/ImportExport/Services/Exporter.php:125
+#: includes/Modules/Sales/Module.php:336
+msgid "Name"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:168
+#: includes/Modules/Calendar/Strings.php:34
+msgid "Activities"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:169
+msgid "Administration"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:170
+msgid "Analytics"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:171
+msgid "Business"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:173
+msgid "Exit to WordPress"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:174
+msgid "Back to site"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:175
+msgid "Log out"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:176
+msgid "Marketing"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:177
+msgid "Profile"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:178
+msgid "Support"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:179
+msgid "New pipeline name"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:180
+#: includes/Modules/Teams/Strings.php:32
+msgid "No"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:181
+msgid "Ask whoever set up your CRM access if you think you should see it."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:182
+msgid "You do not have access to this"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:183
+msgid "Nobody yet."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:184
+msgid "No records yet."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:185
+msgid "No records match these filters."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:186
+msgid "No records match your search."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:187
+msgid "No records match your search and these filters."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:188
+msgid "— None —"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:189
+msgid "—"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:190
+#: includes/Modules/Calls/Http/CallsController.php:240
+#: includes/Modules/Calls/Http/CallsController.php:291
+#: includes/Modules/Calls/Http/CallsController.php:302
+#: includes/Modules/Calls/Http/CallsController.php:315
+#: includes/Modules/Calls/Services/CallService.php:403
+#: includes/Modules/Crm/Http/AccountsController.php:172
+#: includes/Modules/Crm/Http/AccountsController.php:197
+#: includes/Modules/Crm/Http/AccountsController.php:219
+#: includes/Modules/Crm/Http/ContactsController.php:302
+#: includes/Modules/Crm/Http/ContactsController.php:327
+#: includes/Modules/Crm/Http/ContactsController.php:353
+#: includes/Modules/Crm/Services/AccountService.php:266
+#: includes/Modules/Crm/Services/ContactService.php:684
+#: includes/Modules/DocumentLibrary/Http/DocumentLibraryController.php:418
+#: includes/Modules/DocumentLibrary/Http/DocumentLibraryController.php:456
+#: includes/Modules/DocumentLibrary/Http/DocumentLibraryController.php:476
+#: includes/Modules/Leads/Http/LeadsController.php:182
+#: includes/Modules/Leads/Http/LeadsController.php:226
+#: includes/Modules/Leads/Http/LeadsController.php:248
+#: includes/Modules/Leads/Services/LeadConverter.php:89
+#: includes/Modules/Leads/Services/LeadService.php:204
+#: includes/Modules/Meetings/Http/MeetingsController.php:240
+#: includes/Modules/Meetings/Http/MeetingsController.php:291
+#: includes/Modules/Meetings/Http/MeetingsController.php:302
+#: includes/Modules/Meetings/Http/MeetingsController.php:315
+#: includes/Modules/Meetings/Services/MeetingService.php:397
+#: includes/Modules/Sales/Http/OpportunitiesController.php:214
+#: includes/Modules/Sales/Http/OpportunitiesController.php:259
+#: includes/Modules/Sales/Http/OpportunitiesController.php:283
+#: includes/Modules/Sales/Services/OpportunityService.php:481
+#: includes/Modules/Sales/Services/PipelineService.php:361
+#: includes/Modules/Tasks/Http/TasksController.php:245
+#: includes/Modules/Tasks/Http/TasksController.php:296
+#: includes/Modules/Tasks/Http/TasksController.php:307
+#: includes/Modules/Tasks/Http/TasksController.php:320
+#: includes/Modules/Tasks/Services/TaskService.php:337
+#: includes/Modules/Teams/Http/TeamsController.php:130
+msgid "Not found."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:191
+msgid "Nothing scheduled in the next seven days."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:192
+#: includes/Modules/LeadCapture/Strings.php:90
+msgid "Preview"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:193
+msgid "open — still in play"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:194
+msgid "open opportunities"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:195
+msgid "Open leads"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:196
+msgid "Open pipeline"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:197
+msgid "open in total"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:198
+msgid "Organizer"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:199
+msgid "Overdue"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:200
+msgid "overdue"
+msgstr ""
+
+#. translators: %s substituted by the admin application; keep the placeholder(s) in your translation.
+#: includes/Core/Admin/Strings.php:202
+#, php-format
+msgid "Nothing matches “%s”."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:203
+msgid "Go to"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:204
+msgid "Type two letters to search"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:205
+msgid "to move"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:206
+msgid "Nothing has that number."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:207
+msgid "to open"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:208
+msgid "Search contacts, accounts, deals and pages…"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:209
+msgid "Parent"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:210
+#: includes/Modules/Crm/Module.php:376
+#: includes/Modules/Crm/Module.php:413
+#: includes/Modules/LeadCapture/Fields.php:98
+msgid "Phone"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:211
+msgid "A stage marked “won” or “lost” closes the deal that reaches it."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:212
+msgid "Pipelines"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:213
+msgid "The stages a deal moves through, in order. The starred pipeline is the one a new deal starts in."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:214
+msgid "Postal code"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:215
+msgid "Daily work"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:216
+msgid "Only what is waiting for someone today."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:217
+msgid "Sales manager"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:218
+msgid "The numbers, and what the team is doing."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:219
+msgid "Sales rep"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:220
+msgid "Your deals, your diary, your leads."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:221
+#: includes/Modules/Cases/Module.php:334
+#: includes/Modules/Cases/Repositories/CaseRepository.php:74
+#: includes/Modules/Tasks/Module.php:289
+#: includes/Modules/Tasks/Repositories/TaskRepository.php:84
+msgid "Priority"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:222
+msgid "Roles and permissions, a report builder, PDF documents, email campaigns and more come with Pro."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:223
+msgid "Hide this card"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:224
+msgid "Get more from Plugixa CRM"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:225
+msgid "Compare plans"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:226
+msgid "Calendar and mailbox"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:227
+msgid "Two-way sync with Google Calendar and Microsoft 365, and Outlook mail into the CRM."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:228
+msgid "Email campaigns"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:229
+msgid "Send to a list of contacts, see opens and clicks, and honour every unsubscribe."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:230
+msgid "Customer portal"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:231
+msgid "Customers sign in on your site to follow their requests and read shared documents."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:232
+msgid "Excel export"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:233
+msgid "Download any list as an Excel file, with the filter you are looking at."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:234
+msgid "Field permissions"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:236
+msgid "Add your own fields to any record type, in groups you arrange."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:237
+msgid "Hide a field, or make it read-only, for the people who should not change it."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:238
+msgid "Forecasting"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:239
+msgid "Weighted pipeline, win rate and expected revenue by month."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:240
+msgid "Webhooks and working hours"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:241
+msgid "Tell other systems when records change, and book meetings around each person’s hours."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:242
+msgid "Inbox to cases"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:243
+msgid "Turn a support inbox into cases, assigned in turn or to whoever is least busy."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:244
+msgid "Shared dashboards"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:245
+msgid "Design a dashboard once and hand it to everyone, with a default for new people."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:246
+msgid "PDF documents"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:247
+msgid "Design quotes and letters per record type, and print one record or a whole selection."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:248
+msgid "Report builder"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:249
+msgid "Group and total deals, leads, meetings, calls and tasks, as tables or charts."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:250
+msgid "Roles"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:251
+msgid "Decide who sees and edits everything, their team’s records, only their own, or nothing."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:252
+msgid "Share one record"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:253
+msgid "Put a single record in front of a team or named colleagues."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:254
+msgid "Shop and forms"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:255
+msgid "WooCommerce customers and orders, and leads from Gravity Forms, Elementor, WPForms and Contact Form 7."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:256
+msgid "Text messages"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:257
+msgid "Send and receive SMS from a record through Twilio."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:258
+msgid "Connections"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:259
+msgid "Documents and data"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:260
+msgid "Reports and dashboards"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:261
+msgid "Marketing and support"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:262
+msgid "Team and access"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:263
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:264
+msgid "Already bought Pro? Download it from your Plugixa account and install it. It takes over from this plugin and keeps all your data."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:265
+msgid "Everything in the free plugin keeps working. Pro adds the tools below for growing teams, managers who need numbers and customers who need paperwork. Your contacts, deals and history stay as they are when you upgrade."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:266
+msgid "Plugixa CRM Pro"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:267
+msgid "See Pro features"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:268
+msgid "See Pro plans"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:269
+#: includes/Modules/Sales/Module.php:358
+#: includes/Modules/Sales/Repositories/OpportunityRepository.php:220
+msgid "Probability"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:270
+#: includes/Modules/DocumentLibrary/Module.php:173
+#: includes/Modules/KnowledgeBase/Module.php:235
+msgid "Publish date"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:271
+msgid "Qty"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:272
+msgid "Not converted"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:273
+msgid "Keep my own rate"
+msgstr ""
+
+#. translators: %s substituted by the admin application; keep the placeholder(s) in your translation.
+#: includes/Core/Admin/Strings.php:275
+#, php-format
+msgid "Keep my own %s rate"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:276
+msgid "Use the ECB rate again"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:277
+msgid "Once each working day the CRM downloads the ECB’s public reference rates. Nothing about your site or your customers is sent."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:278
+msgid "Automatic rates are off. The rates stay as they are until you change them."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:279
+msgid "Rates are now updated automatically."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:280
+msgid "Update automatically from the European Central Bank"
+msgstr ""
+
+#. translators: %s substituted by the admin application; keep the placeholder(s) in your translation.
+#: includes/Core/Admin/Strings.php:282
+#, php-format
+msgid "The last update failed, so the rates below are from the last one that worked: %s"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:283
+msgid "No rates fetched yet."
+msgstr ""
+
+#. translators: %s substituted by the admin application; keep the placeholder(s) in your translation.
+#: includes/Core/Admin/Strings.php:285
+#, php-format
+msgid "Rates of %s"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:286
+msgid "These rates are more than six days old. Automatic updates may not be running: WordPress runs scheduled tasks only when the site has visitors, or from a real cron job."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:287
+msgid "Update now"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:288
+msgid "Rates updated."
+msgstr ""
+
+#. translators: %s substituted by the admin application; keep the placeholder(s) in your translation.
+#: includes/Core/Admin/Strings.php:290
+#, php-format
+msgid "updated %s"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:291
+msgid "Updating…"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:292
+msgid "Nothing matches that."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:293
+msgid "Nothing to choose from yet — create one first."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:294
+msgid "It may have been deleted, or you may not have access to it. Ask whoever set up your CRM access if you think you should see it."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:295
+msgid "This record is not available"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:296
+msgid "Rows per page"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:297
+msgid "Between 10 and 200."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:298
+#: includes/Modules/Reminders/Module.php:71
+msgid "Reminders"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:299
+#: includes/Modules/Teams/Strings.php:44
+msgid "Remove"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:300
+msgid "Re-open"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:301
+msgid "Restore"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:302
+msgid "Restore examples"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:303
+msgid "Retry"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:304
+#: includes/Modules/LeadCapture/Fields.php:92
+msgid "Salutation"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:305
+#: includes/Modules/Calendar/Strings.php:108
+msgid "Save"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:306
+msgid "That could not be saved."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:307
+msgid "Saved"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:308
+msgid "Saving…"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:309
+msgid "Not set"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:310
+msgid "The default pipeline"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:311
+msgid "Whoever owns the record"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:312
+#: includes/Modules/KnowledgeBase/Frontend/KbRenderer.php:106
+msgid "Search"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:313
+msgid "Search results"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:314
+msgid "Search contacts, accounts, pages…"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:315
+msgid "Search pages…"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:316
+msgid "Basic information"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:317
+msgid "Contact details"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:318
+msgid "Schedule"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:319
+msgid "Select…"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:320
+#: includes/Modules/LeadCapture/Frontend/FormConfig.php:173
+#: includes/Modules/LeadCapture/Frontend/FormRenderer.php:178
+msgid "Send"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:321
+msgid "Set Held"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:322
+msgid "Set Not Held"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:323
+#: includes/Modules/AppManager/Module.php:149
+#: includes/Modules/Calendar/Strings.php:76
+msgid "Settings"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:324
+msgid "This app is switched off in the App manager."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:325
+msgid "Whether it runs at all is decided there. These options only apply while it is on, and nothing here has been lost."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:326
+msgid "Open the App manager"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:327
+msgid "Date and time"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:328
+msgid "How dates are written throughout the app."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:329
+msgid "Lists"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:330
+msgid "How much of a list is shown at once."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:331
+msgid "You can see these settings but not change them — that needs a site administrator."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:332
+msgid "Settings saved."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:333
+msgid "Times are shown in the site timezone, set in WordPress under Settings → General."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:334
+#: includes/Modules/Calls/Module.php:281
+#: includes/Modules/LeadCapture/Strings.php:100
+msgid "Call"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:335
+#: includes/Modules/LeadCapture/Strings.php:101
+msgid "Campaign"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:337
+msgid "Existing Customer"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:338
+#: includes/Modules/Calendar/Strings.php:75
+#: includes/Modules/LeadCapture/Strings.php:105
+msgid "Other"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:339
+#: includes/Modules/Crm/Module.php:363
+#: includes/Modules/LeadCapture/Strings.php:106
+msgid "Partner"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:340
+msgid "Public Relations"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:341
+msgid "Web Site"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:342
+msgid "Stage name"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:343
+msgid "Stage type"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:344
+#: includes/Modules/Calls/Module.php:301
+#: includes/Modules/Meetings/Module.php:304
+msgid "Starts"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:345
+msgid "State"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:346
+#: includes/Modules/Calls/Module.php:291
+#: includes/Modules/Cases/Module.php:329
+#: includes/Modules/Cases/Repositories/CaseRepository.php:68
+#: includes/Modules/DocumentLibrary/Module.php:163
+#: includes/Modules/Email/Module.php:245
+#: includes/Modules/EmailTemplates/Module.php:141
+#: includes/Modules/KnowledgeBase/Module.php:226
+#: includes/Modules/Leads/Module.php:270
+#: includes/Modules/Leads/Repositories/LeadRepository.php:92
+#: includes/Modules/Meetings/Module.php:295
+#: includes/Modules/Sales/Repositories/OpportunityRepository.php:204
+#: includes/Modules/Tasks/Module.php:284
+#: includes/Modules/Tasks/Repositories/TaskRepository.php:78
+msgid "Status"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:347
+msgid "Held"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:348
+msgid "Not Held"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:349
+msgid "Planned"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:350
+#: includes/Modules/LeadCapture/Fields.php:102
+msgid "Street"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:351
+#: includes/Modules/Calls/Module.php:286
+#: includes/Modules/Cases/Module.php:325
+#: includes/Modules/Email/Module.php:241
+#: includes/Modules/EmailTemplates/Module.php:137
+#: includes/Modules/Meetings/Module.php:290
+#: includes/Modules/Tasks/Module.php:279
+msgid "Subject"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:352
+#: includes/Modules/Tasks/Module.php:68
+#: includes/Modules/Tasks/Module.php:192
+#: includes/Modules/Tasks/Module.php:275
+msgid "Tasks"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:353
+msgid "Tax %"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:354
+#: includes/Modules/Teams/Module.php:66
+msgid "Teams"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:355
+msgid "Dark"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:356
+msgid "Light"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:358
+msgid "Move to trash"
+msgstr ""
+
+#. translators: %s substituted by the admin application; keep the placeholder(s) in your translation.
+#: includes/Core/Admin/Strings.php:360
+#, php-format
+msgid "“%s” will be moved to the trash. You can restore it from the trash view."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:361
+msgid "Move to trash?"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:362
+msgid "Trash"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:363
+#: includes/Modules/Cases/Module.php:339
+#: includes/Modules/Cases/Repositories/CaseRepository.php:80
+#: includes/Modules/Crm/Module.php:358
+#: includes/Modules/Crm/Repositories/AccountRepository.php:82
+#: includes/Modules/DocumentLibrary/Module.php:159
+msgid "Type"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:364
+msgid "— Unassigned —"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:365
+msgid "Unit price"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:366
+msgid "Unlink"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:367
+msgid "View site"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:368
+msgid "vs 30 days ago"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:369
+msgid "vs same point last month"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:370
+#: includes/Modules/Crm/Module.php:380
+#: includes/Modules/LeadCapture/Fields.php:99
+#: includes/Modules/LeadCapture/Strings.php:108
+msgid "Website"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:371
+msgid "won — closes the deal"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:372
+msgid "Won this month"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:373
+#: includes/Modules/Teams/Strings.php:35
+msgid "Yes"
+msgstr ""
+
+#: includes/Core/Categories/CategoryService.php:91
+#: includes/Core/Categories/CategoryService.php:120
+msgid "The category could not be saved."
+msgstr ""
+
+#: includes/Core/Categories/CategoryService.php:281
+msgid "A category needs a name."
+msgstr ""
+
+#: includes/Core/Categories/CategoryService.php:282
+#: includes/Modules/EmailTemplates/Http/TemplatesController.php:291
+#: includes/Modules/KnowledgeBase/Http/ArticlesController.php:354
+msgid "That category does not exist."
+msgstr ""
+
+#: includes/Core/Categories/CategoryService.php:283
+msgid "That parent category does not exist."
+msgstr ""
+
+#: includes/Core/Categories/CategoryService.php:284
+msgid "A category cannot be inside itself."
+msgstr ""
+
+#: includes/Core/Categories/CategoryService.php:285
+msgid "That would put the category inside one of its own children."
+msgstr ""
+
+#: includes/Core/Database/Lock.php:176
+msgid "Someone else is changing this right now. Try again in a moment."
+msgstr ""
+
+#: includes/Core/Database/Repository.php:121
+msgid "Owner"
+msgstr ""
+
+#. translators: 1: field name, 2: maximum size in bytes.
+#: includes/Core/Database/Repository.php:593
+#, php-format
+msgid "%1$s is too long. It can hold at most %2$s bytes."
+msgstr ""
+
+#. translators: 1: field name, 2: maximum number of characters.
+#: includes/Core/Database/Repository.php:595
+#, php-format
+msgid "%1$s is too long. It can be at most %2$s characters."
+msgstr ""
+
+#. translators: 1: product currency, 2: quote currency.
+#: includes/Core/Documents/LineItem.php:73
+#, php-format
+msgid "That product is priced in %1$s but this quote is in %2$s."
+msgstr ""
+
+#. translators: 1: product currency, 2: invoice currency.
+#: includes/Core/Documents/LineItem.php:79
+#, php-format
+msgid "That product is priced in %1$s but this invoice is in %2$s."
+msgstr ""
+
+#: includes/Core/Documents/LineItem.php:122
+msgid "A line needs a description."
+msgstr ""
+
+#: includes/Core/Documents/LineItem.php:130
+msgid "A quantity must be greater than zero."
+msgstr ""
+
+#: includes/Core/Documents/LineItem.php:138
+msgid "A price cannot be negative."
+msgstr ""
+
+#: includes/Core/Documents/LineItem.php:146
+msgid "A discount must be between 0 and 100 percent."
+msgstr ""
+
+#: includes/Core/Documents/LineItem.php:154
+msgid "A tax rate must be between 0 and 100."
+msgstr ""
+
+#: includes/Core/Entities/MassAction.php:75
+msgid "That is not a mass action."
+msgstr ""
+
+#: includes/Core/Entities/MassAction.php:81
+msgid "That kind of record cannot be changed in bulk."
+msgstr ""
+
+#: includes/Core/Entities/MassAction.php:89
+msgid "Nothing was selected."
+msgstr ""
+
+#. translators: %d: the maximum number of records per request.
+#: includes/Core/Entities/MassAction.php:97
+#, php-format
+msgid "At most %d records can be changed in one go."
+msgstr ""
+
+#: includes/Core/Entities/MassAction.php:108
+msgid "You do not have permission to do that."
+msgstr ""
+
+#: includes/Core/Entities/MassAction.php:112
+msgid "There is nothing to change."
+msgstr ""
+
+#: includes/Core/Entities/RecordWriter.php:105
+msgid "The record could not be created."
+msgstr ""
+
+#: includes/Core/Entities/RecordWriter.php:132
+msgid "The record could not be updated."
+msgstr ""
+
+#. translators: %s: an entity slug, e.g. "contact".
+#: includes/Core/Entities/RecordWriter.php:197
+#, php-format
+msgid "Records of type \"%s\" cannot be imported."
+msgstr ""
+
+#: includes/Core/Entities/RecordWriter.php:207
+msgid "You do not have permission to save that kind of record."
+msgstr ""
+
+#. translators: %s: a currency code, such as USD.
+#: includes/Core/ExchangeFeed.php:133
+#, php-format
+msgid "The European Central Bank does not publish a rate for %s, so no rates could be worked out against it."
+msgstr ""
+
+#: includes/Core/ExchangeFeed.php:180
+msgid "European Central Bank"
+msgstr ""
+
+#: includes/Core/ExchangeFeed.php:205
+msgid "The European Central Bank sent something that is not its rate table. The rates were left as they were."
+msgstr ""
+
+#. translators: %d: an HTTP status code, such as 503.
+#: includes/Core/ExchangeFeed.php:345
+#, php-format
+msgid "The European Central Bank answered with HTTP %d. The rates were left as they were."
+msgstr ""
+
+#. translators: %s: the field asked for.
+#: includes/Core/Filters/FilterCompiler.php:78
+#, php-format
+msgid "\"%s\" is not something this list can filter on."
+msgstr ""
+
+#. translators: 1: the operator asked for, 2: the field.
+#: includes/Core/Filters/FilterCompiler.php:93
+#, php-format
+msgid "\"%1$s\" is not a comparison that works on \"%2$s\"."
+msgstr ""
+
+#. translators: %s: the field.
+#: includes/Core/Filters/FilterCompiler.php:108
+#, php-format
+msgid "The filter on \"%s\" is missing a value."
+msgstr ""
+
+#: includes/Core/Frontend/AppRenderer.php:106
+msgid "Sign in to open the CRM."
+msgstr ""
+
+#: includes/Core/Frontend/AppRenderer.php:108
+msgid "Sign in"
+msgstr ""
+
+#: includes/Core/Frontend/DevBar.php:114
+msgid "CRM: yes"
+msgstr ""
+
+#: includes/Core/Frontend/DevBar.php:115
+msgid "CRM: no"
+msgstr ""
+
+#: includes/Core/Frontend/DevBar.php:148
+msgid "Sign out"
+msgstr ""
+
+#: includes/Core/Frontend/DevBar.php:149
+msgid "dev only"
+msgstr ""
+
+#: includes/Core/Http/Concurrency.php:112
+msgid "Somebody else changed this record while you were editing it. Reload to see their version before saving yours."
+msgstr ""
+
+#: includes/Core/Http/FiltersController.php:102
+msgid "There is no such record type."
+msgstr ""
+
+#: includes/Core/Http/PublicRequestGuard.php:63
+msgid "This request could not be processed."
+msgstr ""
+
+#: includes/Core/Http/PublicRequestGuard.php:97
+msgid "The anti-spam check did not pass. Please try again."
+msgstr ""
+
+#: includes/Core/Http/PublicRequestGuard.php:158
+msgid "Too many requests. Please wait a little while and try again."
+msgstr ""
+
+#: includes/Core/Http/SettingsController.php:132
+msgid "Automatic rates are switched off."
+msgstr ""
+
+#: includes/Core/Integrations/HttpClient.php:91
+msgid "That request could not be encoded."
+msgstr ""
+
+#: includes/Core/Integrations/HttpClient.php:118
+msgid "That address is not one this site is allowed to contact."
+msgstr ""
+
+#: includes/Core/Integrations/HttpClient.php:127
+msgid "Too many requests to that service just now. It will be retried shortly."
+msgstr ""
+
+#: includes/Core/Integrations/OAuthClient.php:214
+msgid "The service did not return a usable response. Check the token URL."
+msgstr ""
+
+#: includes/Core/Integrations/OAuthClient.php:233
+msgid "The service refused the connection."
+msgstr ""
+
+#: includes/Modules/AppManager/Module.php:76
+#: includes/Modules/AppManager/Strings.php:40
+msgid "App manager"
+msgstr ""
+
+#: includes/Modules/AppManager/Module.php:77
+msgid "Turn features on and off. Anything switched off keeps its data."
+msgstr ""
+
+#: includes/Modules/AppManager/Module.php:150
+msgid "Currency, dates and lists, and each app's own options."
+msgstr ""
+
+#: includes/Modules/AppManager/Services/AppCatalogue.php:131
+msgid "There is no such app."
+msgstr ""
+
+#: includes/Modules/AppManager/Services/AppCatalogue.php:141
+msgid "This app is part of the core and cannot be switched off."
+msgstr ""
+
+#. translators: %s: comma-separated list of app names.
+#: includes/Modules/AppManager/Services/AppCatalogue.php:161
+#, php-format
+msgid "Switch these on first: %s"
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:31
+msgid "Activate"
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:33
+msgid "All apps"
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:34
+msgid "Always on"
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:35
+msgid "Configuration"
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:36
+msgid "Insight"
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:37
+msgid "Tools"
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:38
+msgid "Deactivate"
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:39
+#: includes/Modules/EmailTemplates/Strings.php:42
+#: includes/Modules/LeadCapture/Strings.php:110
+msgid "Inactive"
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:41
+msgid "Core · always on"
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:42
+msgid "Nothing here deletes anything. An app you switch off keeps its records and its settings, and finds them again when you switch it back on."
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:43
+msgid "Switching an app off hides it everywhere, stops its endpoints answering and stops its background work, and keeps all of its data, so you can switch it back on and pick up where you left off."
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:44
+#: includes/Modules/Stream/Strings.php:46
+msgid "Nothing here yet."
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:45
+msgid "Off because something it needs is off."
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:46
+msgid "That could not be changed"
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:47
+msgid "Sales"
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:48
+msgid "See what Pro adds"
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:49
+msgid "More apps come with Pro."
+msgstr ""
+
+#: includes/Modules/Calendar/Module.php:70
+msgid "Meetings, calls and tasks on one calendar, and the timeline on every record."
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:35
+msgid "That change could not be saved, so it has been put back."
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:36
+msgid "Only the first 200 activities in this range are shown. Switch to a shorter range to see the rest."
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:37
+msgid "An activity cannot be changed into another type here."
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:38
+msgid "Move this to the trash?"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:39
+msgid "Log activity"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:40
+msgid "Log {name}"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:41
+msgid "Mark done"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:42
+msgid "Nothing logged against this record yet."
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:43
+msgid "Open record"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:44
+msgid "Agenda"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:46
+msgid "All Day"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:47
+msgid "12-hour (1:00PM)"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:48
+msgid "Calendar content"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:51
+msgid "Close side panel"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:52
+msgid "Event color"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:53
+msgid "Date & time"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:54
+msgid "Day"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:55
+msgid "Days"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:56
+msgid "Delete event"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:58
+msgid "End date"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:59
+msgid "End time"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:60
+msgid "Ends {end}"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:61
+msgid "Event title"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:62
+msgid "General"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:63
+msgid "{count} more.."
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:64
+msgid "24-hour (13:00)"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:65
+msgid "Invalid resource"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:66
+msgid "No resource"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:67
+msgid "Show next month in calendar"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:68
+msgid "Show previous month in calendar"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:70
+msgid "Month"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:71
+msgid "Months"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:72
+msgid "Next {view}"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:73
+msgid "No specific resource"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:74
+msgid "Open side panel"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:77
+msgid "Previous {view}"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:78
+msgid "Custom repeat rule"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:79
+msgid "days"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:80
+msgid "Repeats daily"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:81
+msgid "After"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:83
+msgid "Never"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:84
+msgid "times"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:85
+msgid "Until"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:86
+msgid "Every"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:87
+#: includes/Modules/Calendar/Strings.php:88
+#: includes/Modules/Calendar/Strings.php:97
+msgid "Recurrence"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:89
+msgid "Day {day}"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:90
+msgid "months"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:91
+msgid "{weekday} of the last week of the month"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:92
+msgid "{weekday} last week"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:93
+msgid "Repeats monthly on day {day}"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:94
+msgid "{weekday} week {ord} of the month"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:95
+msgid "{weekday} week {ord}"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:96
+msgid "Repeat"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:98
+msgid "weeks"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:99
+msgid "On"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:100
+msgid "Repeats weekly on {weekday}"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:101
+msgid "years"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:102
+msgid "Repeats annually on {date}"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:103
+msgid "A resource is required."
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:104
+msgid "Resource: {name}"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:105
+msgid "Resource & color"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:106
+msgid "Resource"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:107
+msgid "Resources"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:109
+msgid "All events"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:111
+msgid "Confirm"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:112
+msgid "Only this event"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:113
+msgid "Editing recurring events scope"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:114
+msgid "This and following events"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:115
+msgid "Apply this change to:"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:116
+msgid "Select {color} as event color"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:117
+msgid "Show empty days"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:118
+msgid "Show week number"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:119
+msgid "Show weekends"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:120
+msgid "Start date/time must be before end date/time."
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:121
+#: includes/Modules/Tasks/Repositories/TaskRepository.php:95
+msgid "Start date"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:122
+msgid "Start time"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:123
+msgid "Start week on"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:124
+msgid "Time"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:125
+msgid "Time format"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:126
+msgid "Resource title"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:127
+msgid "Today"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:128
+msgid "agenda"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:129
+msgid "day"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:130
+msgid "month"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:131
+msgid "{view} view options"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:132
+msgid "week"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:133
+msgid "Week"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:134
+msgid "W"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:135
+msgid "Week {week}"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:136
+msgid "Monday"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:137
+msgid "Saturday"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:138
+msgid "Sunday"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:139
+msgid "Weeks"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:140
+msgid "Years"
+msgstr ""
+
+#: includes/Modules/Calendar/Strings.php:141
+msgid "…"
+msgstr ""
+
+#: includes/Modules/Calls/Module.php:67
+msgid "Calls made and planned, logged against the record."
+msgstr ""
+
+#: includes/Modules/Calls/Module.php:296
+#: includes/Modules/Calls/Strings.php:31
+msgid "Direction"
+msgstr ""
+
+#: includes/Modules/Calls/Services/CallService.php:57
+msgid "A call needs a name."
+msgstr ""
+
+#: includes/Modules/Calls/Services/CallService.php:72
+#: includes/Modules/Calls/Services/CallService.php:119
+msgid "The call could not be saved."
+msgstr ""
+
+#: includes/Modules/Calls/Services/CallService.php:229
+#: includes/Modules/Meetings/Services/MeetingService.php:226
+#: includes/Modules/Tasks/Services/TaskService.php:223
+msgid "The calendar range must be two Y-m-d dates."
+msgstr ""
+
+#: includes/Modules/Calls/Services/CallService.php:314
+msgid "A call cannot end before it starts."
+msgstr ""
+
+#: includes/Modules/Calls/Strings.php:32
+msgid "Inbound"
+msgstr ""
+
+#: includes/Modules/Calls/Strings.php:33
+msgid "Outbound"
+msgstr ""
+
+#: includes/Modules/Calls/Strings.php:34
+msgid "10m"
+msgstr ""
+
+#: includes/Modules/Calls/Strings.php:35
+msgid "45m"
+msgstr ""
+
+#: includes/Modules/Calls/Strings.php:36
+msgid "5m"
+msgstr ""
+
+#: includes/Modules/Calls/Strings.php:37
+msgid "Edit call"
+msgstr ""
+
+#: includes/Modules/Calls/Strings.php:38
+msgid "No calls yet"
+msgstr ""
+
+#: includes/Modules/Calls/Strings.php:39
+msgid "Log a call you made or plan one. It shows on the calendar and on the record it is about."
+msgstr ""
+
+#: includes/Modules/Calls/Strings.php:40
+msgid "New call"
+msgstr ""
+
+#: includes/Modules/Calls/Strings.php:41
+msgid "Search calls…"
+msgstr ""
+
+#: includes/Modules/Cases/Http/CasesController.php:157
+msgid "The next case number must be a positive whole number."
+msgstr ""
+
+#: includes/Modules/Cases/Http/CasesController.php:202
+msgid "That is not a case status."
+msgstr ""
+
+#: includes/Modules/Cases/Http/CasesController.php:241
+#: includes/Modules/Cases/Http/CasesController.php:279
+#: includes/Modules/Cases/Services/CaseService.php:110
+msgid "That case does not exist."
+msgstr ""
+
+#: includes/Modules/Cases/Http/CasesController.php:290
+#: includes/Modules/Crm/Http/AccountsController.php:208
+#: includes/Modules/Crm/Http/ContactsController.php:338
+#: includes/Modules/DocumentLibrary/Http/DocumentLibraryController.php:465
+#: includes/Modules/Leads/Http/LeadsController.php:237
+#: includes/Modules/Sales/Http/OpportunitiesController.php:270
+#: includes/Modules/Teams/Http/TeamsController.php:119
+msgid "Not found in the trash."
+msgstr ""
+
+#: includes/Modules/Cases/Module.php:71
+#: includes/Modules/Cases/Module.php:232
+#: includes/Modules/Cases/Module.php:321
+#: includes/Modules/Cases/Strings.php:52
+msgid "Cases"
+msgstr ""
+
+#: includes/Modules/Cases/Module.php:72
+msgid "Customer questions and problems, numbered and tracked until they are closed."
+msgstr ""
+
+#: includes/Modules/Cases/Module.php:320
+msgid "Case"
+msgstr ""
+
+#: includes/Modules/Cases/Services/CaseService.php:65
+#: includes/Modules/Cases/Services/CaseService.php:122
+msgid "A case needs a subject."
+msgstr ""
+
+#: includes/Modules/Cases/Services/CaseService.php:88
+#: includes/Modules/Cases/Services/CaseService.php:130
+msgid "The case could not be saved."
+msgstr ""
+
+#. translators: %s: the field name.
+#: includes/Modules/Cases/Services/CaseService.php:261
+#, php-format
+msgid "That is not a valid %s."
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:31
+msgid "All cases"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:32
+msgid "Number"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:33
+msgid "Case numbering"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:34
+msgid "That number has already been used, so numbering stays where it is. A counter only moves forward — otherwise two cases would end up with the same reference."
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:35
+msgid "Every case gets a reference like C-00042, and it never changes once given. Set where the next one starts — for example at 1000, so your numbering does not advertise how new the queue is."
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:36
+msgid "Next case number"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:37
+msgid "Next case:"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:38
+msgid "Saved. The next case will use this number."
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:39
+msgid "High"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:40
+msgid "Low"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:41
+msgid "Normal"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:42
+msgid "Urgent"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:43
+msgid "Assigned"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:44
+#: includes/Modules/Cases/Strings.php:53
+msgid "Closed"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:45
+msgid "Duplicate"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:46
+msgid "New"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:47
+msgid "Pending"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:48
+msgid "Rejected"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:49
+msgid "Incident"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:50
+msgid "Problem"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:51
+msgid "Question"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:54
+msgid "No cases yet"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:55
+msgid "A case is a customer’s question or problem, tracked from the first message until it is closed."
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:56
+msgid "New case"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:57
+msgid "No cases yet."
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:58
+msgid "Search cases…"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:59
+msgid "Related to"
+msgstr ""
+
+#: includes/Modules/Cases/Strings.php:60
+msgid "— Not set —"
+msgstr ""
+
+#: includes/Modules/Crm/Module.php:73
+msgid "Accounts and contacts"
+msgstr ""
+
+#: includes/Modules/Crm/Module.php:74
+msgid "The companies and people every other record is kept against."
+msgstr ""
+
+#: includes/Modules/Crm/Module.php:361
+msgid "Customer"
+msgstr ""
+
+#: includes/Modules/Crm/Module.php:362
+msgid "Prospect"
+msgstr ""
+
+#: includes/Modules/Crm/Module.php:364
+msgid "Supplier"
+msgstr ""
+
+#: includes/Modules/Crm/Repositories/ContactRepository.php:90
+#: includes/Modules/KnowledgeBase/Module.php:222
+#: includes/Modules/KnowledgeBase/Strings.php:58
+msgid "Title"
+msgstr ""
+
+#: includes/Modules/Crm/Services/AccountService.php:47
+msgid "An account needs a name."
+msgstr ""
+
+#: includes/Modules/Crm/Services/AccountService.php:56
+#: includes/Modules/Crm/Services/AccountService.php:89
+msgid "The account could not be saved."
+msgstr ""
+
+#: includes/Modules/Crm/Services/AccountService.php:171
+msgid "An account cannot be its own parent."
+msgstr ""
+
+#: includes/Modules/Crm/Services/AccountService.php:179
+msgid "That parent account does not exist."
+msgstr ""
+
+#: includes/Modules/Crm/Services/AccountService.php:189
+msgid "That would make the account hierarchy circular."
+msgstr ""
+
+#: includes/Modules/Crm/Services/ContactService.php:52
+msgid "A contact needs a first or last name."
+msgstr ""
+
+#: includes/Modules/Crm/Services/ContactService.php:65
+#: includes/Modules/Crm/Services/ContactService.php:120
+msgid "The contact could not be saved."
+msgstr ""
+
+#: includes/Modules/Crm/Services/ContactService.php:166
+msgid "This contact is already linked to that account."
+msgstr ""
+
+#: includes/Modules/Crm/Services/ContactService.php:191
+msgid "The link could not be saved."
+msgstr ""
+
+#: includes/Modules/Crm/Services/ContactService.php:395
+msgid "That value is not valid."
+msgstr ""
+
+#: includes/Modules/Crm/Services/ContactService.php:403
+msgid "That email address is not valid."
+msgstr ""
+
+#: includes/Modules/Crm/Services/ContactService.php:411
+msgid "That value is already on this contact."
+msgstr ""
+
+#: includes/Modules/Crm/Services/ContactService.php:439
+msgid "That value could not be saved."
+msgstr ""
+
+#: includes/Modules/Crm/Services/ContactService.php:676
+#: includes/Modules/Leads/Services/LeadConverter.php:155
+msgid "That account does not exist."
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:31
+msgid "Add company"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:32
+msgid "Add another email…"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:33
+msgid "Billing address"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:34
+msgid "Birthday"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:35
+msgid "Companies"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:36
+msgid "Email addresses"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:37
+msgid "Primary address"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:38
+msgid "Primary company"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:39
+msgid "No accounts yet"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:40
+msgid "An account is a company you do business with. Its contacts, deals and cases all hang off it."
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:41
+msgid "No contacts yet"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:42
+msgid "A contact is a person you deal with. Add one here, or bring a list in under Administration → Import."
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:43
+msgid "Make primary"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:44
+msgid "New account"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:45
+msgid "New contact"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:46
+msgid "Not linked to any company yet."
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:47
+msgid "No email addresses yet."
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:48
+msgid "No contacts linked to this account yet."
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:49
+msgid "People"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:50
+msgid "Primary"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:51
+msgid "Role"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:52
+msgid "e.g. Technical advisor"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:53
+msgid "Search accounts…"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:54
+msgid "Search contacts…"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:55
+msgid "Classification"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:56
+msgid "Shipping address"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:57
+msgid "SIC code"
+msgstr ""
+
+#: includes/Modules/Crm/Strings.php:58
+msgid "Subsidiaries"
+msgstr ""
+
+#. translators: %d: the tab's position.
+#: includes/Modules/Dashboards/Layout.php:72
+#, php-format
+msgid "Tab %d"
+msgstr ""
+
+#: includes/Modules/Dashboards/Module.php:67
+msgid "The home screen: the tiles, and the widgets each person arranges for themselves."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Http/DocumentLibraryController.php:98
+msgid "There is no such record."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Http/DocumentLibraryController.php:104
+#: includes/Modules/DocumentLibrary/Http/DocumentLibraryController.php:569
+#: includes/Modules/Documents/Http/DocumentsController.php:134
+#: includes/Modules/Notes/Http/NotesController.php:128
+#: includes/Modules/Records/Services/PersonalData.php:113
+#: includes/Modules/Records/Services/PersonalData.php:154
+#: includes/Modules/Stream/Http/StreamController.php:85
+#: includes/Modules/Tags/Http/EntityTagsController.php:92
+msgid "That record does not exist."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Http/DocumentLibraryController.php:130
+#: includes/Modules/DocumentLibrary/Http/DocumentLibraryController.php:563
+msgid "A document cannot be linked to that."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Http/DocumentLibraryController.php:379
+msgid "A document needs a file."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Http/DocumentLibraryController.php:441
+#: includes/Modules/Documents/Http/DocumentsController.php:314
+msgid "No file was sent."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Http/DocumentLibraryController.php:514
+#: includes/Modules/DocumentLibrary/Services/FolderService.php:67
+msgid "That folder does not exist."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Http/DocumentLibraryController.php:641
+#: includes/Modules/DocumentLibrary/Services/DocumentLibraryService.php:273
+msgid "That document does not exist."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Http/DocumentLibraryController.php:649
+#: includes/Modules/Documents/Http/DocumentsController.php:368
+msgid "That file is no longer on the server."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Module.php:74
+#: includes/Modules/DocumentLibrary/Module.php:150
+#: includes/Modules/DocumentLibrary/Strings.php:40
+msgid "Documents"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Module.php:75
+msgid "A library of files, linked to the records they belong to."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Module.php:149
+msgid "Document"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Module.php:166
+#: includes/Modules/DocumentLibrary/Strings.php:34
+#: includes/Modules/Email/Strings.php:35
+#: includes/Modules/Email/Strings.php:39
+#: includes/Modules/KnowledgeBase/Strings.php:38
+msgid "Draft"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Module.php:168
+#: includes/Modules/DocumentLibrary/Strings.php:33
+msgid "Cancelled"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Module.php:169
+#: includes/Modules/DocumentLibrary/Strings.php:35
+msgid "Expired"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Module.php:177
+#: includes/Modules/DocumentLibrary/Strings.php:42
+msgid "Expiration date"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Services/DocumentLibraryService.php:47
+msgid "A document needs a name."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Services/DocumentLibraryService.php:77
+#: includes/Modules/DocumentLibrary/Services/DocumentLibraryService.php:101
+msgid "The document could not be saved."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Services/DocumentLibraryService.php:149
+msgid "The file could not be replaced."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Services/FolderService.php:66
+msgid "A folder needs a name."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Services/FolderService.php:68
+msgid "That parent folder does not exist."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Services/FolderService.php:69
+msgid "A folder cannot be inside itself."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Services/FolderService.php:70
+msgid "That would put the folder inside one of its own sub-folders."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:31
+#: includes/Modules/KnowledgeBase/Frontend/KbRenderer.php:121
+#: includes/Modules/KnowledgeBase/Strings.php:31
+msgid "All"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:36
+msgid "Contract"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:37
+msgid "EULA"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:38
+msgid "License Agreement"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:39
+msgid "NDA"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:41
+msgid "Edit folder"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:43
+msgid "File"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:44
+msgid "Choose a file to upload."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:45
+msgid "Folder"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:46
+msgid "Folder actions"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:47
+msgid "Folders"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:48
+msgid "Link"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:49
+msgid "Link document"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:50
+msgid "Link record"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:51
+#: includes/Modules/Integrations/Strings.php:47
+msgid "Linked records"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:52
+msgid "No documents yet"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:53
+msgid "Keep contracts, brochures and other files here, and link them to the records they belong to."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:54
+msgid "Media library"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:55
+msgid "private copy from the media library"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:56
+msgid "Choose from the media library"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:57
+msgid "Use this file"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:58
+msgid "New document"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:59
+msgid "New folder"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:60
+msgid "No file chosen"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:61
+msgid "No documents linked to this record yet."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:62
+msgid "Not linked to any records yet."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:63
+msgid "Parent folder"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:64
+msgid "Visible in portal"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:65
+msgid "Customers linked to this document — or to the company it belongs to — can download it from the portal. Off means nobody outside the company sees it."
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:66
+msgid "Replace file"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:67
+msgid "Search documents…"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:68
+msgid "Publishing"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:69
+msgid "Top Level"
+msgstr ""
+
+#: includes/Modules/DocumentLibrary/Strings.php:70
+msgid "Upload file"
+msgstr ""
+
+#: includes/Modules/Documents/FileIntake.php:102
+#: includes/Modules/Documents/FileIntake.php:159
+msgid "The file could not be stored."
+msgstr ""
+
+#: includes/Modules/Documents/FileIntake.php:147
+#: includes/Modules/Documents/FileIntake.php:288
+msgid "That file is empty."
+msgstr ""
+
+#: includes/Modules/Documents/FileIntake.php:173
+#: includes/Modules/Documents/FileIntake.php:233
+#: includes/Modules/Documents/FileIntake.php:346
+msgid "That file could not be read."
+msgstr ""
+
+#: includes/Modules/Documents/FileIntake.php:202
+msgid "You do not have permission to use the media library."
+msgstr ""
+
+#: includes/Modules/Documents/FileIntake.php:208
+msgid "That media file does not exist."
+msgstr ""
+
+#: includes/Modules/Documents/FileIntake.php:212
+msgid "You do not have permission to use that media file."
+msgstr ""
+
+#: includes/Modules/Documents/FileIntake.php:219
+msgid "That media file is not on this server, so it cannot be copied."
+msgstr ""
+
+#: includes/Modules/Documents/FileIntake.php:278
+msgid "That file did not arrive in one piece. Try again."
+msgstr ""
+
+#. translators: %s: the list of allowed file extensions.
+#: includes/Modules/Documents/FileIntake.php:334
+#, php-format
+msgid "That kind of file cannot be attached. Allowed: %s."
+msgstr ""
+
+#: includes/Modules/Documents/FileIntake.php:354
+msgid "That file is not what its name says it is, so it has not been saved."
+msgstr ""
+
+#. translators: %s: the maximum file size, e.g. "10 MB".
+#: includes/Modules/Documents/FileIntake.php:406
+#, php-format
+msgid "That file is too big. The most this site accepts is %s."
+msgstr ""
+
+#: includes/Modules/Documents/HealthCheck.php:118
+msgid "Plugixa CRM: attached files are publicly readable."
+msgstr ""
+
+#: includes/Modules/Documents/HealthCheck.php:119
+msgid "Your web server is serving the folder the CRM stores attachments in, so a file could be read by anyone who has its URL. Apache deny rules were written but your server does not use them — nginx, for example, ignores .htaccess entirely. Add a deny rule for this path to your server configuration:"
+msgstr ""
+
+#: includes/Modules/Documents/Http/DocumentsController.php:109
+#: includes/Modules/Documents/Http/DocumentsController.php:358
+#: includes/Modules/Documents/Services/DocumentService.php:183
+msgid "That file does not exist."
+msgstr ""
+
+#: includes/Modules/Documents/Http/DocumentsController.php:124
+msgid "There is no such thing to attach a file to."
+msgstr ""
+
+#: includes/Modules/Documents/Module.php:68
+msgid "Files attached to a record, kept in private storage."
+msgstr ""
+
+#: includes/Modules/Documents/Services/DocumentService.php:155
+msgid "The file could not be saved."
+msgstr ""
+
+#: includes/Modules/Documents/Strings.php:34
+msgid "No files attached to this record yet."
+msgstr ""
+
+#: includes/Modules/Documents/Strings.php:35
+#: includes/Modules/Notes/Strings.php:34
+msgid "Nothing in the trash."
+msgstr ""
+
+#: includes/Modules/Documents/Strings.php:36
+msgid "Upload"
+msgstr ""
+
+#: includes/Modules/Email/Http/EmailsController.php:190
+#: includes/Modules/Email/Http/EmailsController.php:242
+#: includes/Modules/Email/Http/EmailsController.php:264
+#: includes/Modules/Email/Services/EmailService.php:423
+msgid "That email does not exist."
+msgstr ""
+
+#: includes/Modules/Email/Http/EmailsController.php:253
+msgid "That email is not in the trash."
+msgstr ""
+
+#: includes/Modules/Email/Module.php:68
+#: includes/Modules/Email/Module.php:146
+#: includes/Modules/Email/Module.php:237
+#: includes/Modules/Email/Strings.php:43
+msgid "Emails"
+msgstr ""
+
+#: includes/Modules/Email/Module.php:69
+msgid "Write and keep emails against the records they are about."
+msgstr ""
+
+#: includes/Modules/Email/Module.php:250
+#: includes/Modules/Email/Strings.php:42
+#: includes/Modules/Email/Strings.php:58
+msgid "Sent"
+msgstr ""
+
+#: includes/Modules/Email/Repositories/EmailRepository.php:82
+msgid "(no subject)"
+msgstr ""
+
+#: includes/Modules/Email/Services/EmailService.php:62
+#: includes/Modules/Email/Services/EmailService.php:101
+msgid "The email could not be saved."
+msgstr ""
+
+#: includes/Modules/Email/Services/EmailService.php:89
+msgid "An email that has been sent can no longer be edited."
+msgstr ""
+
+#: includes/Modules/Email/Services/EmailService.php:164
+msgid "That email has already been sent."
+msgstr ""
+
+#: includes/Modules/Email/Services/EmailService.php:174
+msgid "An email needs at least one recipient who can be written to."
+msgstr ""
+
+#: includes/Modules/Email/Services/EmailService.php:202
+msgid "WordPress could not hand the message to the mail server."
+msgstr ""
+
+#: includes/Modules/Email/Services/EmailService.php:208
+msgid "The email could not be sent. Check the site’s outgoing mail configuration."
+msgstr ""
+
+#: includes/Modules/Email/Services/EmailService.php:339
+msgid "That is not an email status."
+msgstr ""
+
+#: includes/Modules/Email/Services/EmailService.php:350
+msgid "An email is marked sent by sending it, not by saving it."
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:31
+msgid "Separate addresses with commas."
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:32
+msgid "Bcc"
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:33
+msgid "Cc"
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:34
+msgid "Compose"
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:36
+msgid "Formatting is kept when the message is sent."
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:37
+msgid "This email has been sent and can no longer be edited."
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:38
+#: includes/Modules/KnowledgeBase/Strings.php:37
+msgid "Archived"
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:40
+msgid "Failed"
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:41
+msgid "Sending"
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:44
+msgid "From address"
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:45
+msgid "Leave empty to use the site’s own address."
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:46
+msgid "From name"
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:47
+msgid "Learn more"
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:48
+msgid "No emails yet"
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:49
+msgid "Emails you send and receive in the CRM are kept here, linked to the records they are about."
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:50
+msgid "New email"
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:51
+msgid "No emails yet."
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:52
+msgid "Outgoing email"
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:53
+msgid "The CRM sends through WordPress, so delivery is whatever this site is already set up to use. If mail is not arriving, that is a site-wide setting rather than a CRM one — an SMTP plugin is the usual fix."
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:54
+msgid "Reply-To"
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:55
+msgid "Leave empty to use the CRM’s default."
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:56
+msgid "Where replies should go, if not the from address."
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:57
+msgid "Search emails…"
+msgstr ""
+
+#: includes/Modules/Email/Strings.php:59
+msgid "Fills the subject and body if they are empty."
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Examples.php:54
+#: includes/Modules/EmailTemplates/Module.php:65
+#: includes/Modules/EmailTemplates/Module.php:129
+#: includes/Modules/EmailTemplates/Strings.php:32
+msgid "Email templates"
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Examples.php:94
+msgid "Welcome — enquiry received"
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Examples.php:105
+msgid "Follow-up after a conversation"
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Examples.php:126
+msgid "Case acknowledgement"
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Examples.php:138
+msgid "Proposal sent — follow up"
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Examples.php:155
+msgid "Monthly newsletter"
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Examples.php:176
+msgid "Confirm your subscription"
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Http/TemplatesController.php:176
+#: includes/Modules/EmailTemplates/Http/TemplatesController.php:231
+#: includes/Modules/EmailTemplates/Http/TemplatesController.php:253
+#: includes/Modules/EmailTemplates/Services/TemplateService.php:181
+msgid "That template does not exist."
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Http/TemplatesController.php:242
+msgid "That template is not in the trash."
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Module.php:66
+msgid "Reusable messages with placeholders, for replies and campaigns."
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Module.php:128
+msgid "Email template"
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Services/TemplateService.php:44
+#: includes/Modules/EmailTemplates/Services/TemplateService.php:72
+msgid "A template needs a name."
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Services/TemplateService.php:51
+#: includes/Modules/EmailTemplates/Services/TemplateService.php:76
+msgid "The template could not be saved."
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Services/TemplateService.php:155
+msgid "That is not a template status."
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Strings.php:31
+msgid "Category"
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Strings.php:33
+msgid "No email templates yet"
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Strings.php:34
+msgid "A template is a reusable message, with placeholders for the name and details of whoever receives it."
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Strings.php:35
+msgid "New template"
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Strings.php:36
+#: includes/Modules/KnowledgeBase/Strings.php:55
+msgid "None"
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Strings.php:37
+msgid "Use {Contact.first_name}, {Account.name}, {Person.first_name} for whoever it is sent to, {User.name} for the sender, and {today}. A field you cannot see is left blank."
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Strings.php:38
+msgid "Search templates…"
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Strings.php:39
+msgid "Placeholders work here — type them as plain text."
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Strings.php:40
+msgid "What you pick it by, not what the reader sees."
+msgstr ""
+
+#: includes/Modules/EmailTemplates/Strings.php:43
+msgid "What the reader sees. Placeholders work here too."
+msgstr ""
+
+#: includes/Modules/ImportExport/Http/ImportExportController.php:199
+msgid "No file was uploaded."
+msgstr ""
+
+#: includes/Modules/ImportExport/Http/ImportExportController.php:318
+msgid "The file could not be built on this server. Try the CSV format."
+msgstr ""
+
+#: includes/Modules/ImportExport/Module.php:66
+msgid "Import and export"
+msgstr ""
+
+#: includes/Modules/ImportExport/Module.php:67
+msgid "Bring records in from a spreadsheet, and take any list out."
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/Exporter.php:105
+msgid "ID"
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/Exporter.php:174
+msgid "That kind of record does not exist."
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/Exporter.php:180
+msgid "You do not have permission to export those."
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/Importer.php:87
+#: includes/Modules/ImportExport/Services/ImportService.php:127
+#: includes/Modules/ImportExport/Services/ImportService.php:156
+#: includes/Modules/ImportExport/Services/ImportService.php:198
+msgid "That import does not exist."
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/Importer.php:91
+msgid "That import has been reverted."
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/Importer.php:97
+msgid "The uploaded file is no longer available."
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/Importer.php:103
+#: includes/Modules/ImportExport/Services/ImportService.php:53
+msgid "That kind of record cannot be imported."
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/Importer.php:189
+msgid "The row was empty."
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/Importer.php:196
+msgid "A record with that email address already exists."
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/Importer.php:207
+msgid "No existing record matched."
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/ImportService.php:63
+msgid "You do not have permission to create those."
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/ImportService.php:71
+msgid "That is not an import mode."
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/ImportService.php:77
+msgid "Import expects a CSV file."
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/ImportService.php:110
+msgid "The import could not be started."
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/ImportService.php:164
+msgid "This import has already started, so its columns can no longer be changed."
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/ImportService.php:202
+msgid "That import has already been reverted."
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/ImportService.php:210
+msgid "You do not have permission to remove those."
+msgstr ""
+
+#: includes/Modules/ImportExport/Services/ImportService.php:232
+msgid "This import cannot be reverted: the record of what it created is missing. The imported records are still there and have not been touched."
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:31
+msgid "Back"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:32
+msgid "Choose a file"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:33
+msgid "Choose a CSV file"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:34
+msgid "Column in your file"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:35
+msgid "CRM field"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:36
+msgid "Do not import"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:37
+msgid "Existing records are matched on email address."
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:38
+msgid "Errors"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:39
+msgid "Example"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:40
+msgid "Export"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:41
+msgid "CSV (.csv)"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:42
+#: includes/Modules/ImportExport/Strings.php:55
+msgid "Import"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:43
+msgid "Import another file"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:44
+msgid "When a record already exists"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:45
+msgid "What are you importing?"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:46
+msgid "Line"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:47
+msgid "Match columns"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:48
+msgid "Skip it — only add new records"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:49
+msgid "Update it, and add the ones that are new"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:50
+msgid "Update it — add nothing"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:51
+msgid "Result"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:52
+msgid "Reverting moves the records this import created to the trash. Records it updated are not changed back."
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:53
+msgid "Revert this import"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:54
+msgid "Reverted. The records this import created are in the trash."
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:56
+msgid "Skipped"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:57
+msgid "Updated"
+msgstr ""
+
+#: includes/Modules/ImportExport/Strings.php:58
+msgid "What happened"
+msgstr ""
+
+#: includes/Modules/Integrations/Http/IntegrationsController.php:302
+msgid "That job is not on this connection."
+msgstr ""
+
+#: includes/Modules/Integrations/Http/IntegrationsController.php:398
+msgid "That integration cannot be used on this site yet."
+msgstr ""
+
+#: includes/Modules/Integrations/Http/IntegrationsController.php:496
+msgid "This connection is switched off."
+msgstr ""
+
+#: includes/Modules/Integrations/Http/IntegrationsController.php:570
+msgid "That integration is not installed on this site."
+msgstr ""
+
+#: includes/Modules/Integrations/Module.php:84
+#: includes/Modules/Integrations/Strings.php:54
+msgid "Integrations"
+msgstr ""
+
+#: includes/Modules/Integrations/Module.php:85
+msgid "Connectors to other services, and the queue that runs them."
+msgstr ""
+
+#: includes/Modules/Integrations/Module.php:186
+msgid "Every five minutes (Plugixa CRM mail)"
+msgstr ""
+
+#: includes/Modules/Integrations/Services/RecordEffects.php:83
+msgid "No task was created: Tasks is switched off in the App manager."
+msgstr ""
+
+#: includes/Modules/Integrations/Services/RecordEffects.php:99
+msgid "The task had no subject once its placeholders were filled in."
+msgstr ""
+
+#. translators: %s: the entity slug.
+#: includes/Modules/Integrations/Services/RecordEffects.php:153
+#, php-format
+msgid "Records of type \"%s\" cannot be tagged."
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:31
+msgid "Configure"
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:32
+msgid "Connected"
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:33
+msgid "Disabled"
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:34
+msgid "Enabled"
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:35
+msgid "Failed jobs"
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:36
+msgid "Installed"
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:37
+msgid "Started. It runs in the background."
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:38
+msgid "Things you can run"
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:39
+msgid "Connection"
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:40
+msgid "Forget these details"
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:41
+msgid "This deletes the stored details and stops anything queued. Records already synced are kept."
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:42
+msgid "Attempts"
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:43
+msgid "What went wrong"
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:44
+#: includes/Modules/Stream/Strings.php:61
+#: includes/Modules/Tasks/Module.php:274
+msgid "Task"
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:46
+#: includes/Modules/Stream/Strings.php:40
+msgid "Recent activity"
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:48
+msgid "This connection can no longer be read, which usually means the site security keys were changed. Enter the details again."
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:49
+msgid "Nothing has been queued yet."
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:50
+msgid "There is no such integration on this site."
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:51
+msgid "What it does"
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:52
+msgid "Switched off"
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:53
+msgid "Switched on"
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:55
+msgid "Connect the CRM to the other tools you use. Switch one on to start, and open it to choose what it does."
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:56
+msgid "Not connected"
+msgstr ""
+
+#: includes/Modules/Integrations/Strings.php:57
+msgid "Refresh"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Frontend/KbRenderer.php:80
+msgid "That article could not be found."
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Frontend/KbRenderer.php:96
+msgid "All articles"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Frontend/KbRenderer.php:102
+msgid "Search help articles"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Frontend/KbRenderer.php:105
+msgid "Search help articles…"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Frontend/KbRenderer.php:141
+msgid "Nothing matched your search."
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Frontend/KbRenderer.php:142
+msgid "There are no help articles yet."
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Http/ArticlesController.php:248
+#: includes/Modules/KnowledgeBase/Http/ArticlesController.php:286
+#: includes/Modules/KnowledgeBase/Http/ArticlesController.php:308
+#: includes/Modules/KnowledgeBase/Services/ArticleService.php:73
+msgid "That article does not exist."
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Http/ArticlesController.php:297
+msgid "That article is not in the trash."
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Module.php:74
+#: includes/Modules/KnowledgeBase/Module.php:147
+#: includes/Modules/KnowledgeBase/Module.php:218
+#: includes/Modules/KnowledgeBase/Strings.php:49
+msgid "Knowledge base"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Module.php:75
+msgid "Articles for your team, and a public help centre if you want one."
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Module.php:217
+#: includes/Modules/KnowledgeBase/Strings.php:41
+msgid "Article"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Module.php:231
+#: includes/Modules/KnowledgeBase/Strings.php:50
+msgid "Language"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Module.php:239
+#: includes/Modules/KnowledgeBase/Strings.php:45
+msgid "Expires"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Services/ArticleService.php:49
+#: includes/Modules/KnowledgeBase/Services/ArticleService.php:83
+msgid "An article needs a title."
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Services/ArticleService.php:55
+#: includes/Modules/KnowledgeBase/Services/ArticleService.php:87
+msgid "The article could not be saved."
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Services/ArticleService.php:231
+msgid "That is not an article status."
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:32
+msgid "A plain-text copy is kept for search."
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:33
+msgid "Customers can read this in the portal"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:34
+msgid "Published only makes it visible to your team. Tick this as well before it reaches customers."
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:35
+msgid "Anyone can read this in the public help centre"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:36
+msgid "Publishes it to the open web, where search engines will index it. Separate from the portal tick above — being readable by your customers does not make an article public."
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:39
+msgid "In review"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:40
+msgid "Published"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:42
+msgid "Categories"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:43
+msgid "Category actions"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:44
+msgid "Edit category"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:46
+msgid "Publish a public help centre"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:47
+msgid "Public help centre"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:48
+msgid "Place the [plugixa_crm_kb] shortcode on a page to show it. Only articles ticked \"Anyone can read this in the public help centre\" appear — being readable in the customer portal is a separate, narrower permission and does not publish an article to the web."
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:51
+msgid "No articles yet"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:52
+msgid "Articles answer common questions — for your team, and for your customers if you publish them."
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:53
+msgid "New article"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:54
+msgid "New category"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:56
+msgid "Parent category"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:57
+msgid "Search articles…"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:59
+msgid "Uncategorised"
+msgstr ""
+
+#: includes/Modules/KnowledgeBase/Strings.php:60
+msgid "Visible"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:52
+#: includes/Modules/LeadCapture/Module.php:82
+#: includes/Modules/LeadCapture/Strings.php:123
+msgid "Web forms"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:130
+msgid "Contact us"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:132
+msgid "Get in touch"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:133
+msgid "Tell us what you need and the right person will come back to you within one working day."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:134
+msgid "Send message"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:135
+msgid "Thanks — we have your details and will be in touch shortly."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:166
+#: includes/Modules/LeadCapture/Examples.php:168
+msgid "Request a quote"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:169
+msgid "A few details and we will put a price together for you."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:170
+msgid "Request quote"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:171
+msgid "Thanks — your request is with our team and a quote is on its way."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:217
+msgid "Newsletter signup"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:219
+msgid "Subscribe to our newsletter"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:220
+msgid "One email a month. No more than that, and you can leave whenever you like."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:221
+msgid "Subscribe"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:222
+msgid "Almost there — check your inbox and click the link to confirm."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:223
+msgid "I agree to receive email updates and understand I can unsubscribe at any time."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:233
+msgid "Book a demo"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:235
+msgid "See it for yourself"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:236
+msgid "Thirty minutes, screen shared, no slides. Tell us who you are and we will find a time."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:237
+msgid "Book my demo"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:238
+msgid "Thanks — we will email you a few times that work."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:267
+msgid "Partner enquiry"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:269
+msgid "Become a partner"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:270
+msgid "We work with a small number of resellers and implementation partners. Tell us about your business and we will take it from there."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:271
+msgid "Send enquiry"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:272
+msgid "Thanks — our partnerships team will read this and reply personally."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:309
+msgid "Event registration"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:311
+msgid "Reserve your place"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:312
+msgid "Places are limited. Register below and we will send joining details nearer the time."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:313
+msgid "Reserve my place"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:314
+msgid "You are registered — joining details will follow by email."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Examples.php:315
+msgid "I am happy to be contacted about this event."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Fields.php:104
+msgid "State or county"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Fields.php:105
+msgid "Postcode"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Frontend/Block.php:87
+msgid "Choose a form in the block settings."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Frontend/Block.php:95
+msgid "That form is inactive or no longer exists."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Frontend/FormConfig.php:174
+msgid "Thank you."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Frontend/FormConfig.php:175
+#: includes/Modules/LeadCapture/Frontend/FormRenderer.php:369
+msgid "Leave this field empty"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Frontend/FormConfig.php:176
+msgid "Sorry, that could not be sent."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Frontend/FormConfig.php:177
+msgid "Sorry, that could not be sent. Please try again."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Frontend/FormRenderer.php:387
+#: includes/Modules/LeadCapture/Services/SubmissionHandler.php:465
+msgid "Thanks — we have your details and will be in touch."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Frontend/FormRenderer.php:388
+msgid "Sorry, that could not be sent. Please check the form and try again."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Frontend/FormRenderer.php:389
+msgid "Thank you — your email address is confirmed."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Frontend/FormRenderer.php:390
+#: includes/Modules/LeadCapture/Services/SubmissionHandler.php:237
+msgid "That confirmation link has expired. Please fill in the form again."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Frontend/FormRenderer.php:391
+#: includes/Modules/LeadCapture/Services/SubmissionHandler.php:206
+msgid "That confirmation link is not valid. It may already have been used."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Http/LeadCaptureController.php:183
+#: includes/Modules/LeadCapture/Http/LeadCaptureController.php:225
+#: includes/Modules/LeadCapture/Http/LeadCaptureController.php:247
+#: includes/Modules/LeadCapture/Services/CaptureService.php:513
+msgid "That form does not exist."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Http/LeadCaptureController.php:236
+msgid "That form is not in the trash."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Module.php:83
+msgid "Sign-up forms for your site that create leads, with double opt-in."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Services/CaptureService.php:47
+#: includes/Modules/LeadCapture/Services/CaptureService.php:99
+msgid "A form needs a name."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Services/CaptureService.php:78
+#: includes/Modules/LeadCapture/Services/CaptureService.php:103
+msgid "The form could not be saved."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Services/CaptureService.php:163
+msgid "The redirect address must be a page on this site."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Services/CaptureService.php:182
+msgid "That is not a form status."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Services/CaptureService.php:192
+msgid "That is not a lead source."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Services/CaptureService.php:217
+msgid "A form needs at least one field to collect."
+msgstr ""
+
+#. translators: %s: field name.
+#: includes/Modules/LeadCapture/Services/CaptureService.php:307
+#, php-format
+msgid "“%s” cannot be collected by a public form."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Services/OptIn.php:118
+msgid "Please confirm your email address"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Services/OptIn.php:136
+#: includes/Modules/LeadCapture/Services/OptIn.php:182
+msgid "Confirm your email address"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Services/OptIn.php:181
+msgid "Thanks for getting in touch. Please confirm your email address so we know it is really you:"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Services/OptIn.php:183
+msgid "If you did not fill in a form on our website, you can ignore this message and nothing will be kept."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Services/SubmissionHandler.php:84
+msgid "This form is not accepting submissions."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Services/SubmissionHandler.php:121
+msgid "Please fill in the required fields."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Services/SubmissionHandler.php:134
+msgid "Please choose one of the options offered."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Services/SubmissionHandler.php:147
+msgid "Please tell us your name."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Services/SubmissionHandler.php:216
+msgid "That form no longer exists."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Services/SubmissionHandler.php:478
+msgid "Almost there — please click the link in the email we just sent to confirm your address."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:31
+msgid "Every available field is already on the form."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:32
+#: includes/Modules/LeadCapture/Strings.php:69
+msgid "Text"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:33
+msgid "Add a block"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:34
+msgid "Break the form into sections. Blocks collect nothing."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:35
+msgid "Form builder"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:36
+msgid "Consent notice"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:37
+msgid "Shown above the button — say what you will do with their details and link your privacy policy."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:38
+msgid "Text box"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:39
+msgid "Radio buttons"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:40
+msgid "Dropdown"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:41
+msgid "Phone number"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:42
+msgid "Create the lead straight away, before they confirm"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:43
+msgid "Off means nothing is stored until they click the link — which is what “we will not keep your details until you confirm” actually promises. On means you keep the lead even if the email never arrives."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:44
+msgid "A line between sections. Nothing to configure."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:45
+msgid "Skip if a lead with that email already exists"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:46
+msgid "Add the “CRM lead form” block to any page, or paste this shortcode:"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:47
+msgid "Ask as"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:48
+msgid "A dropdown only narrows the answers — the value still goes into the same CRM field."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:49
+msgid "Help text"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:50
+msgid "Shown under the field, and read out by screen readers."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:51
+msgid "Label"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:52
+msgid "Leave empty to use the CRM’s own name for it."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:53
+msgid "Answers"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:54
+msgid "One per line. Without any, the field stays a text box — anything else would be an unanswerable question."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:55
+msgid "Placeholder"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:56
+msgid "An example, not a label — it disappears as soon as they type."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:57
+msgid "Height (rows)"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:58
+msgid "Width"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:59
+msgid "Half-width fields pair up, and stack on a narrow screen."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:60
+msgid "Fields"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:62
+msgid "Only these can be submitted. Anything else a visitor sends is discarded, so a form can never set who a lead is assigned to or how it is scored."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:63
+msgid "On the form"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:64
+#: includes/Modules/LeadCapture/Strings.php:68
+msgid "Heading"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:65
+msgid "Introduction"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:66
+msgid "Divider"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:67
+msgid "Field"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:70
+msgid "For your reference, not shown to visitors."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:71
+msgid "New web form"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:72
+msgid "Nothing on the form yet — add a field to begin."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:73
+msgid "Nothing yet."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:74
+msgid "Open form builder"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:75
+#: includes/Modules/LeadCapture/Strings.php:81
+msgid "Double opt-in"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:76
+msgid "Built-in message"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:77
+msgid "Ask people to confirm their email address"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:78
+msgid "Link valid for (hours)"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:79
+msgid "Message after submitting"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:80
+msgid "Shown once they submit, telling them to check their inbox."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:82
+msgid "Confirmation email"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:83
+msgid "Use {confirm_link} for the link. Leave empty for a plain built-in message."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:84
+msgid "Confirmed"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:85
+msgid "Lead created"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:86
+msgid "Already known"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:87
+msgid "Awaiting confirmation"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:88
+msgid "Lead updated"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:89
+msgid "Basic formatting and links are allowed, as in a post."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:91
+msgid "Add a field — a form with none renders nothing at all."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:92
+msgid "Layout only — on your site the theme supplies the fonts and colours."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:93
+msgid "Recent submissions"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:94
+msgid "Reorder"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:95
+msgid "Required"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:96
+msgid "Save the form once, then lay it out."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:97
+msgid "Search forms…"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:98
+msgid "Select something on the form to edit it."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:99
+msgid "Lead source"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:103
+msgid "Existing customer"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:104
+msgid "Stamped on every lead this form creates."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:107
+msgid "Public relations"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:111
+msgid "Button text"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:112
+msgid "Thank-you message"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:113
+msgid "Or send them to a page"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:114
+msgid "A page on this site. Leave empty to show the message instead."
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:115
+msgid "(no name given)"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:116
+msgid "Unsaved changes"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:117
+msgid "View lead"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:118
+msgid "Full width"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:119
+msgid "Half"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:120
+msgid "What the visitor sees"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:121
+msgid "No web forms yet"
+msgstr ""
+
+#: includes/Modules/LeadCapture/Strings.php:122
+msgid "A web form puts a sign-up form on your site. Every submission becomes a lead."
+msgstr ""
+
+#: includes/Modules/Leads/Module.php:67
+msgid "People who might become customers — scored, qualified and converted."
+msgstr ""
+
+#: includes/Modules/Leads/Module.php:249
+#: includes/Modules/Stream/Strings.php:35
+msgid "Lead"
+msgstr ""
+
+#: includes/Modules/Leads/Module.php:275
+#: includes/Modules/Leads/Repositories/LeadRepository.php:103
+#: includes/Modules/Leads/Strings.php:55
+msgid "Score"
+msgstr ""
+
+#: includes/Modules/Leads/Module.php:279
+#: includes/Modules/Leads/Repositories/LeadRepository.php:98
+#: includes/Modules/Leads/Strings.php:58
+msgid "Source"
+msgstr ""
+
+#: includes/Modules/Leads/Services/LeadConverter.php:95
+msgid "This lead has already been converted."
+msgstr ""
+
+#: includes/Modules/Leads/Services/LeadConverter.php:170
+msgid "This lead has neither a person nor a company to convert."
+msgstr ""
+
+#: includes/Modules/Leads/Services/LeadService.php:51
+msgid "A lead cannot be created as converted. Create it, then convert it."
+msgstr ""
+
+#: includes/Modules/Leads/Services/LeadService.php:62
+msgid "A lead needs a name or a company."
+msgstr ""
+
+#: includes/Modules/Leads/Services/LeadService.php:71
+#: includes/Modules/Leads/Services/LeadService.php:119
+msgid "The lead could not be saved."
+msgstr ""
+
+#: includes/Modules/Leads/Services/LeadService.php:92
+msgid "A converted lead cannot be edited."
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:31
+msgid "All leads"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:32
+msgid "Also create an opportunity"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:33
+msgid "Convert"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:34
+msgid "This will promote the lead into your CRM records. It cannot be undone."
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:35
+msgid "Convert lead"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:36
+msgid "Converted"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:37
+msgid "Converted on"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:38
+msgid "Create account"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:39
+msgid "Create contact"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:40
+msgid "Create opportunity"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:41
+msgid "Expected value"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:42
+msgid "Carried into the opportunity on convert."
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:43
+msgid "Leads to work"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:44
+msgid "Link to the account you choose below"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:45
+msgid "No leads yet"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:46
+msgid "A lead is someone who might become a customer. Qualify them, then convert them into a contact, an account and a deal."
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:47
+msgid "New lead"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:48
+msgid "No company on this lead — no account will be created"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:49
+msgid "No open leads."
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:50
+msgid "No opportunity"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:51
+msgid "No person on this lead — no contact will be created"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:52
+msgid "Opportunity name"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:53
+msgid "Ready to qualify?"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:54
+msgid "Promote this lead into an account, a contact and an opportunity."
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:56
+msgid "Search leads…"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:57
+msgid "Qualification"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:59
+msgid "(company only)"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:60
+msgid "Link to an existing account instead"
+msgstr ""
+
+#: includes/Modules/Leads/Strings.php:63
+#: includes/Modules/Sales/Module.php:331
+#: includes/Modules/Stream/Strings.php:38
+msgid "Opportunity"
+msgstr ""
+
+#: includes/Modules/Meetings/Module.php:69
+msgid "Meetings with contacts and colleagues, on everyone’s calendar."
+msgstr ""
+
+#: includes/Modules/Meetings/Module.php:285
+#: includes/Modules/Stream/Strings.php:36
+msgid "Meeting"
+msgstr ""
+
+#: includes/Modules/Meetings/Module.php:300
+#: includes/Modules/Meetings/Strings.php:36
+msgid "Location"
+msgstr ""
+
+#: includes/Modules/Meetings/Services/MeetingService.php:54
+msgid "A meeting needs a name."
+msgstr ""
+
+#: includes/Modules/Meetings/Services/MeetingService.php:69
+#: includes/Modules/Meetings/Services/MeetingService.php:116
+msgid "The meeting could not be saved."
+msgstr ""
+
+#: includes/Modules/Meetings/Services/MeetingService.php:308
+msgid "A meeting cannot end before it starts."
+msgstr ""
+
+#: includes/Modules/Meetings/Strings.php:31
+msgid "1d"
+msgstr ""
+
+#: includes/Modules/Meetings/Strings.php:32
+msgid "3h"
+msgstr ""
+
+#: includes/Modules/Meetings/Strings.php:33
+msgid "Edit meeting"
+msgstr ""
+
+#: includes/Modules/Meetings/Strings.php:34
+msgid "No meetings yet"
+msgstr ""
+
+#: includes/Modules/Meetings/Strings.php:35
+msgid "Schedule a meeting with contacts and colleagues. It shows on everyone’s calendar."
+msgstr ""
+
+#: includes/Modules/Meetings/Strings.php:37
+msgid "New meeting"
+msgstr ""
+
+#: includes/Modules/Meetings/Strings.php:38
+msgid "Search meetings…"
+msgstr ""
+
+#: includes/Modules/Notes/Http/NotesController.php:103
+#: includes/Modules/Notes/Services/NoteService.php:258
+msgid "That note does not exist."
+msgstr ""
+
+#: includes/Modules/Notes/Http/NotesController.php:118
+msgid "There is no such thing to note."
+msgstr ""
+
+#: includes/Modules/Notes/Module.php:62
+#: includes/Modules/Notes/Strings.php:37
+msgid "Notes"
+msgstr ""
+
+#: includes/Modules/Notes/Module.php:63
+msgid "Free text written against any record."
+msgstr ""
+
+#: includes/Modules/Notes/Services/NoteService.php:110
+msgid "The note could not be saved."
+msgstr ""
+
+#: includes/Modules/Notes/Services/NoteService.php:224
+msgid "A note needs something in it."
+msgstr ""
+
+#: includes/Modules/Notes/Services/NoteService.php:232
+msgid "That note is too long."
+msgstr ""
+
+#: includes/Modules/Notes/Strings.php:32
+msgid "Edit note"
+msgstr ""
+
+#: includes/Modules/Notes/Strings.php:33
+msgid "Nothing written about this record yet."
+msgstr ""
+
+#: includes/Modules/Notes/Strings.php:35
+msgid "Customer can see this"
+msgstr ""
+
+#: includes/Modules/Notes/Strings.php:36
+msgid "Show this to the customer in the portal"
+msgstr ""
+
+#: includes/Modules/Notes/Strings.php:38
+msgid "Write a note…"
+msgstr ""
+
+#: includes/Modules/Notifications/Module.php:63
+#: includes/Modules/Notifications/Strings.php:34
+msgid "Notifications"
+msgstr ""
+
+#: includes/Modules/Notifications/Module.php:64
+msgid "The bell in the header, and the inbox behind it."
+msgstr ""
+
+#: includes/Modules/Notifications/Strings.php:31
+msgid "Due {time}"
+msgstr ""
+
+#: includes/Modules/Notifications/Strings.php:32
+msgid "Mark all read"
+msgstr ""
+
+#: includes/Modules/Notifications/Strings.php:33
+msgid "Nothing to catch up on."
+msgstr ""
+
+#: includes/Modules/Notifications/Strings.php:35
+msgid "Reminder — {name}"
+msgstr ""
+
+#: includes/Modules/Records/Module.php:73
+msgid "Records"
+msgstr ""
+
+#: includes/Modules/Records/Module.php:74
+msgid "Favourites, duplicates and merging, the audit log and personal-data requests."
+msgstr ""
+
+#: includes/Modules/Records/Services/Auditor.php:195
+msgid "System"
+msgstr ""
+
+#: includes/Modules/Records/Services/MergeService.php:67
+msgid "A record cannot be merged into itself."
+msgstr ""
+
+#: includes/Modules/Records/Services/MergeService.php:100
+msgid "That kind of record cannot be merged."
+msgstr ""
+
+#: includes/Modules/Records/Services/MergeService.php:107
+msgid "One of those records no longer exists."
+msgstr ""
+
+#: includes/Modules/Records/Services/MergeService.php:118
+msgid "You do not have permission to change that record."
+msgstr ""
+
+#: includes/Modules/Records/Services/MergeService.php:122
+msgid "You do not have permission to remove the other record."
+msgstr ""
+
+#: includes/Modules/Records/Services/MergeService.php:247
+msgid "The merge could not finish moving everything onto the kept record. Nothing was deleted — try the merge again."
+msgstr ""
+
+#: includes/Modules/Records/Services/PersonalData.php:107
+msgid "That kind of record has no personal-data report."
+msgstr ""
+
+#: includes/Modules/Records/Services/PersonalData.php:117
+msgid "You do not have permission to read that record."
+msgstr ""
+
+#: includes/Modules/Records/Services/PersonalData.php:148
+msgid "That kind of record cannot be erased this way."
+msgstr ""
+
+#: includes/Modules/Records/Services/PersonalData.php:160
+msgid "You do not have permission to erase that record."
+msgstr ""
+
+#: includes/Modules/Records/Services/PersonalData.php:173
+#: includes/Modules/Records/Services/PersonalData.php:537
+msgid "(erased)"
+msgstr ""
+
+#. translators: %s: the kind of CRM record.
+#: includes/Modules/Records/Services/PersonalData.php:408
+#, php-format
+msgid "Plugixa CRM — %s"
+msgstr ""
+
+#. translators: 1: the kind of CRM record, 2: its id.
+#: includes/Modules/Records/Services/PersonalData.php:443
+#, php-format
+msgid "Anonymised Plugixa CRM %1$s #%2$d and removed its attached data. The record itself was kept so any history attached to it remains meaningful."
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:32
+msgid "Moved to trash"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:33
+msgid "Personal data erased"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:34
+msgid "History"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:35
+msgid "Merged"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:36
+#: includes/Modules/Sales/Strings.php:38
+msgid "Nothing recorded yet."
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:37
+msgid "Restored"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:38
+msgid "Changed"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:39
+msgid "Duplicates"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:40
+msgid "These share an email address, so they are almost certainly the same party. Merging moves notes, tags, files, activities and history onto the record you keep, and puts the other in the trash — so a mistake can be undone."
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:41
+msgid "— kept"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:42
+msgid "Look at"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:43
+msgid "Merge these"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:44
+msgid "— merged into the first"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:45
+msgid "No duplicates found."
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:46
+msgid "ERASE"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:47
+msgid "Personal data"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:48
+msgid "Erase personal data"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:49
+msgid "This removes the name, contact details, addresses, notes and attachments, and cannot be undone. The record itself is kept — anonymised — so cases, invoices and other history attached to it still make sense."
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:50
+msgid "Hide what we hold"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:51
+msgid "{n} entries"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:52
+msgid "Show what we hold"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:53
+msgid "the record itself"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:54
+msgid "Type {word} to confirm"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:55
+msgid "Add to favourites"
+msgstr ""
+
+#: includes/Modules/Records/Strings.php:56
+msgid "Remove from favourites"
+msgstr ""
+
+#: includes/Modules/Reminders/Module.php:72
+msgid "“Tell me before this happens”, on meetings, calls and tasks."
+msgstr ""
+
+#: includes/Modules/Reminders/Module.php:261
+msgid "Every 5 minutes"
+msgstr ""
+
+#: includes/Modules/Sales/Module.php:74
+#: includes/Modules/Sales/Module.php:219
+#: includes/Modules/Sales/Module.php:332
+#: includes/Modules/Sales/Strings.php:41
+msgid "Opportunities"
+msgstr ""
+
+#: includes/Modules/Sales/Module.php:75
+msgid "Deals, the pipelines they move through, and the board."
+msgstr ""
+
+#: includes/Modules/Sales/Module.php:350
+#: includes/Modules/Sales/Repositories/OpportunityRepository.php:195
+#: includes/Modules/Sales/Strings.php:45
+msgid "Stage"
+msgstr ""
+
+#: includes/Modules/Sales/Services/OpportunityService.php:49
+msgid "An opportunity needs a name."
+msgstr ""
+
+#: includes/Modules/Sales/Services/OpportunityService.php:61
+#: includes/Modules/Sales/Services/OpportunityService.php:271
+msgid "No pipeline exists yet."
+msgstr ""
+
+#: includes/Modules/Sales/Services/OpportunityService.php:90
+#: includes/Modules/Sales/Services/OpportunityService.php:153
+msgid "The opportunity could not be saved."
+msgstr ""
+
+#: includes/Modules/Sales/Services/OpportunityService.php:187
+msgid "That stage does not exist."
+msgstr ""
+
+#: includes/Modules/Sales/Services/OpportunityService.php:197
+msgid "That stage belongs to a different pipeline."
+msgstr ""
+
+#: includes/Modules/Sales/Services/OpportunityService.php:223
+msgid "The opportunity could not be moved."
+msgstr ""
+
+#: includes/Modules/Sales/Services/OpportunityService.php:334
+msgid "That stage does not belong to the chosen pipeline."
+msgstr ""
+
+#: includes/Modules/Sales/Services/OpportunityService.php:346
+msgid "That pipeline has no stages."
+msgstr ""
+
+#: includes/Modules/Sales/Services/PipelineService.php:41
+msgid "Sales Pipeline"
+msgstr ""
+
+#: includes/Modules/Sales/Services/PipelineService.php:105
+msgid "A pipeline needs a name."
+msgstr ""
+
+#: includes/Modules/Sales/Services/PipelineService.php:122
+msgid "The pipeline could not be saved."
+msgstr ""
+
+#: includes/Modules/Sales/Services/PipelineService.php:170
+msgid "The last pipeline cannot be deleted."
+msgstr ""
+
+#: includes/Modules/Sales/Services/PipelineService.php:181
+msgid "Move the opportunities out of this pipeline before deleting it."
+msgstr ""
+
+#: includes/Modules/Sales/Services/PipelineService.php:209
+msgid "A stage needs a name."
+msgstr ""
+
+#: includes/Modules/Sales/Services/PipelineService.php:233
+msgid "The stage could not be saved."
+msgstr ""
+
+#: includes/Modules/Sales/Services/PipelineService.php:284
+msgid "Move the opportunities out of this stage before deleting it."
+msgstr ""
+
+#: includes/Modules/Sales/Services/PipelineService.php:312
+msgid "That stage is not in this pipeline."
+msgstr ""
+
+#: includes/Modules/Sales/Strings.php:31
+msgid "Board"
+msgstr ""
+
+#: includes/Modules/Sales/Strings.php:32
+msgid "Created in"
+msgstr ""
+
+#: includes/Modules/Sales/Strings.php:33
+msgid "List"
+msgstr ""
+
+#: includes/Modules/Sales/Strings.php:34
+msgid "No opportunities yet"
+msgstr ""
+
+#: includes/Modules/Sales/Strings.php:35
+msgid "An opportunity is a deal you are working on, moving through the stages of a pipeline."
+msgstr ""
+
+#: includes/Modules/Sales/Strings.php:36
+msgid "Lost because"
+msgstr ""
+
+#: includes/Modules/Sales/Strings.php:37
+msgid "New opportunity"
+msgstr ""
+
+#: includes/Modules/Sales/Strings.php:39
+msgid "No pipeline has been set up yet."
+msgstr ""
+
+#: includes/Modules/Sales/Strings.php:40
+msgid "No open opportunities yet."
+msgstr ""
+
+#: includes/Modules/Sales/Strings.php:42
+msgid "Pipeline"
+msgstr ""
+
+#: includes/Modules/Sales/Strings.php:43
+msgid "Search opportunities…"
+msgstr ""
+
+#: includes/Modules/Sales/Strings.php:44
+msgid "Stage and amount"
+msgstr ""
+
+#: includes/Modules/Sales/Strings.php:46
+msgid "Stage history"
+msgstr ""
+
+#: includes/Modules/Stream/Http/StreamController.php:75
+msgid "That record type has no stream."
+msgstr ""
+
+#: includes/Modules/Stream/Module.php:69
+msgid "Stream"
+msgstr ""
+
+#: includes/Modules/Stream/Module.php:70
+msgid "The activity feed on every record, and following a record’s changes."
+msgstr ""
+
+#. translators: %s: the name of the person who assigned it.
+#: includes/Modules/Stream/Services/StreamRecorder.php:181
+#, php-format
+msgid "%s assigned this to you"
+msgstr ""
+
+#. translators: %s: the name of the person who changed it.
+#: includes/Modules/Stream/Services/StreamRecorder.php:210
+#, php-format
+msgid "%s changed the status"
+msgstr ""
+
+#: includes/Modules/Stream/Services/StreamRecorder.php:219
+#: includes/Modules/Stream/Services/StreamService.php:452
+#: includes/Modules/Stream/Strings.php:41
+msgid "Someone"
+msgstr ""
+
+#: includes/Modules/Stream/Services/StreamService.php:192
+msgid "There is nothing to post."
+msgstr ""
+
+#: includes/Modules/Stream/Services/StreamService.php:202
+msgid "The post could not be saved."
+msgstr ""
+
+#. translators: %s: the name of the person who mentioned them.
+#: includes/Modules/Stream/Services/StreamService.php:386
+#, php-format
+msgid "%s mentioned you"
+msgstr ""
+
+#. translators: %s: the name of the person who posted.
+#: includes/Modules/Stream/Services/StreamService.php:443
+#, php-format
+msgid "%s posted"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:31
+msgid "Follow"
+msgstr ""
+
+#. translators: %d substituted by the admin application; keep the placeholder(s) in your translation.
+#: includes/Modules/Stream/Strings.php:33
+#, php-format
+msgid "%d following"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:34
+msgid "Following"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:37
+msgid "Nothing has happened yet."
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:39
+msgid "Post"
+msgstr ""
+
+#. translators: %s substituted by the admin application; keep the placeholder(s) in your translation.
+#: includes/Modules/Stream/Strings.php:43
+#, php-format
+msgid "assigned this to %s"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:44
+msgid "created this"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:45
+msgid "moved this to the trash"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:47
+msgid "linked this to another record"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:48
+msgid "restored this"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:49
+msgid "changed the status"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:50
+msgid "removed the assignee"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:51
+msgid "made changes"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:52
+msgid "reassigned"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:53
+msgid "created"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:54
+msgid "trashed"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:55
+msgid "wrote on"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:56
+msgid "linked"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:57
+msgid "restored"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:58
+msgid "changed the status of"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:59
+msgid "changed"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:60
+msgid "updated"
+msgstr ""
+
+#: includes/Modules/Stream/Strings.php:62
+msgid "Write something. Use @username to notify someone."
+msgstr ""
+
+#: includes/Modules/Tags/Http/EntityTagsController.php:82
+#: includes/Modules/Tags/Services/EntityTagService.php:89
+msgid "There is no such thing to tag."
+msgstr ""
+
+#: includes/Modules/Tags/Http/TagsController.php:144
+#: includes/Modules/Tags/Services/TagService.php:96
+msgid "That tag does not exist."
+msgstr ""
+
+#: includes/Modules/Tags/Module.php:66
+#: includes/Modules/Tags/Strings.php:42
+msgid "Tags"
+msgstr ""
+
+#: includes/Modules/Tags/Module.php:67
+msgid "Labels on contacts and accounts, and a filter on every list."
+msgstr ""
+
+#: includes/Modules/Tags/Services/EntityTagService.php:100
+msgid "One of those tags does not exist."
+msgstr ""
+
+#: includes/Modules/Tags/Services/TagService.php:76
+msgid "The tag could not be saved."
+msgstr ""
+
+#: includes/Modules/Tags/Services/TagService.php:169
+msgid "A tag needs a name."
+msgstr ""
+
+#: includes/Modules/Tags/Services/TagService.php:177
+msgid "That name does not make a usable tag."
+msgstr ""
+
+#. translators: %s: the tag name.
+#: includes/Modules/Tags/Services/TagService.php:188
+#, php-format
+msgid "A tag called \"%s\" already exists."
+msgstr ""
+
+#: includes/Modules/Tags/Services/TagService.php:196
+msgid "A colour must be a hex code like #2563eb."
+msgstr ""
+
+#: includes/Modules/Tags/Strings.php:31
+msgid "Add a tag…"
+msgstr ""
+
+#: includes/Modules/Tags/Strings.php:32
+msgid "Add tag"
+msgstr ""
+
+#: includes/Modules/Tags/Strings.php:33
+msgid "All tags"
+msgstr ""
+
+#: includes/Modules/Tags/Strings.php:34
+msgid "Delete this tag and remove it from every record"
+msgstr ""
+
+#: includes/Modules/Tags/Strings.php:35
+msgid "Filter by tag"
+msgstr ""
+
+#: includes/Modules/Tags/Strings.php:36
+msgid "New tag name"
+msgstr ""
+
+#: includes/Modules/Tags/Strings.php:37
+msgid "No tags yet."
+msgstr ""
+
+#: includes/Modules/Tags/Strings.php:38
+msgid "No tags exist yet. Create some under Settings → Tags."
+msgstr ""
+
+#: includes/Modules/Tags/Strings.php:39
+msgid "records"
+msgstr ""
+
+#: includes/Modules/Tags/Strings.php:40
+msgid "Tag"
+msgstr ""
+
+#: includes/Modules/Tags/Strings.php:41
+msgid "Deleting a tag is permanent and removes it from every record carrying it."
+msgstr ""
+
+#: includes/Modules/Tags/Strings.php:43
+msgid "Labels you can put on contacts and accounts, and filter any list by."
+msgstr ""
+
+#: includes/Modules/Tags/Strings.php:44
+msgid "unused"
+msgstr ""
+
+#: includes/Modules/Tasks/Module.php:69
+msgid "Things to do, with a due date and the record they are about."
+msgstr ""
+
+#: includes/Modules/Tasks/Repositories/TaskRepository.php:90
+msgid "Due date"
+msgstr ""
+
+#: includes/Modules/Tasks/Services/TaskService.php:70
+msgid "A task needs a name."
+msgstr ""
+
+#: includes/Modules/Tasks/Services/TaskService.php:80
+#: includes/Modules/Tasks/Services/TaskService.php:118
+msgid "The task could not be saved."
+msgstr ""
+
+#: includes/Modules/Tasks/Strings.php:31
+msgid "Complete"
+msgstr ""
+
+#: includes/Modules/Tasks/Strings.php:32
+msgid "Date Completed"
+msgstr ""
+
+#: includes/Modules/Tasks/Strings.php:33
+msgid "Edit task"
+msgstr ""
+
+#: includes/Modules/Tasks/Strings.php:34
+msgid "No tasks yet"
+msgstr ""
+
+#: includes/Modules/Tasks/Strings.php:35
+msgid "A task is something somebody has to do, with a due date and the record it is about."
+msgstr ""
+
+#: includes/Modules/Tasks/Strings.php:36
+msgid "My tasks"
+msgstr ""
+
+#: includes/Modules/Tasks/Strings.php:37
+msgid "New task"
+msgstr ""
+
+#: includes/Modules/Tasks/Strings.php:38
+msgid "No due date"
+msgstr ""
+
+#: includes/Modules/Tasks/Strings.php:39
+msgid "Nothing assigned to you."
+msgstr ""
+
+#: includes/Modules/Tasks/Strings.php:40
+msgid "Search tasks…"
+msgstr ""
+
+#: includes/Modules/Tasks/Strings.php:41
+msgid "Canceled"
+msgstr ""
+
+#: includes/Modules/Tasks/Strings.php:42
+msgid "Completed"
+msgstr ""
+
+#: includes/Modules/Tasks/Strings.php:43
+msgid "Not Started"
+msgstr ""
+
+#: includes/Modules/Tasks/Strings.php:44
+msgid "Started"
+msgstr ""
+
+#: includes/Modules/Teams/Http/AccessController.php:146
+#: includes/Modules/Teams/Http/AccessController.php:203
+msgid "That user could not be found."
+msgstr ""
+
+#: includes/Modules/Teams/Http/AccessController.php:162
+msgid "That account belongs to a customer. Giving it staff access would put one person on both sides."
+msgstr ""
+
+#: includes/Modules/Teams/Http/AccessController.php:197
+msgid "You cannot remove your own access. Ask another administrator."
+msgstr ""
+
+#: includes/Modules/Teams/Http/AccessController.php:215
+msgid "That user has access through their WordPress role, so it cannot be removed here."
+msgstr ""
+
+#: includes/Modules/Teams/Http/TeamsController.php:167
+#: includes/Modules/Teams/Services/TeamService.php:132
+msgid "That team does not exist."
+msgstr ""
+
+#: includes/Modules/Teams/Module.php:67
+msgid "Groups of users who share records."
+msgstr ""
+
+#: includes/Modules/Teams/Services/TeamService.php:102
+#: includes/Modules/Teams/Services/TeamService.php:141
+msgid "A team needs a name."
+msgstr ""
+
+#: includes/Modules/Teams/Services/TeamService.php:114
+#: includes/Modules/Teams/Services/TeamService.php:156
+msgid "The team could not be saved."
+msgstr ""
+
+#: includes/Modules/Teams/Strings.php:31
+msgid "Access granted."
+msgstr ""
+
+#: includes/Modules/Teams/Strings.php:33
+msgid "Access removed."
+msgstr ""
+
+#: includes/Modules/Teams/Strings.php:34
+msgid "Via WordPress role"
+msgstr ""
+
+#: includes/Modules/Teams/Strings.php:36
+msgid "Add a user"
+msgstr ""
+
+#: includes/Modules/Teams/Strings.php:37
+msgid "CRM access"
+msgstr ""
+
+#: includes/Modules/Teams/Strings.php:38
+msgid "Anyone listed here can open the CRM. By default they can read their team’s records and edit their own."
+msgstr ""
+
+#: includes/Modules/Teams/Strings.php:39
+msgid "Give access"
+msgstr ""
+
+#: includes/Modules/Teams/Strings.php:40
+msgid "Members"
+msgstr ""
+
+#: includes/Modules/Teams/Strings.php:41
+msgid "New team"
+msgstr ""
+
+#: includes/Modules/Teams/Strings.php:42
+msgid "No teams yet. Create one to share records across a group of users."
+msgstr ""
+
+#: includes/Modules/Teams/Strings.php:43
+msgid "Order"
+msgstr ""
+
+#: includes/Modules/Teams/Strings.php:45
+msgid "Search people…"
+msgstr ""
+
+#: plugixa-crm.php:55
+msgid "Plugixa CRM: dependencies are missing. Run \"composer install\" in the plugin directory."
+msgstr ""

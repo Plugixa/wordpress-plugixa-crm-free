@@ -1,0 +1,191 @@
+/**
+ * Plugixa CRM — web-to-lead form.
+ *
+ * LAYOUT ONLY, AND THAT NOW MEANS SOMETHING NARROWER THAN IT USED TO. This file arranges the form —
+ * the two-column grid, the field stacks, the container query. What a control LOOKS like is not
+ * here; it is in `controls.css`, which this stylesheet declares as a dependency.
+ *
+ * WHAT THIS DOCBLOCK USED TO SAY, AND WHY IT WAS WRONG. It claimed the file set no borders, fonts
+ * or button styling "because this markup lands inside somebody else's theme… and every rule it adds
+ * is one the site owner then has to fight". The goal was right and the premise was false: it
+ * assumed the THEME styles bare form elements. Classic themes usually do; block themes do not — and
+ * block themes are now the WordPress default. Verified on Twenty Twenty-Five, whose seventeen
+ * stylesheets are all block-scoped and none of which matches a bare `input` or `button`. The result
+ * was a form rendered in raw user-agent chrome: `border: 2px inset`, `padding: 1px 2px`, and a grey
+ * bevelled Send button.
+ *
+ * Writing nothing was never the way to avoid a fight — writing at ZERO SPECIFICITY is.
+ * `controls.css` wraps every selector in `:where()`, so any theme rule at all outranks it and the
+ * site owner never has to reach for `!important`. Read that file before adding a visual rule here.
+ *
+ * The notice states below stay, because they have to be distinguishable from surrounding text to
+ * mean anything, and they use `currentColor` and transparency so they take the theme's palette
+ * rather than imposing one.
+ */
+
+/*
+ * Two columns, so a field can be half of something. Everything spans both tracks unless it asks not
+ * to, which means a form that never uses the setting is laid out exactly as it was before this grid
+ * existed — the wrapper is not a redesign.
+ */
+.plugixa-crm-form__fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1em;
+}
+
+.plugixa-crm-form__fields > * {
+  grid-column: 1 / -1;
+}
+
+.plugixa-crm-form__field--half {
+  grid-column: span 1;
+}
+
+/*
+ * CONTAINER WIDTH, NOT VIEWPORT WIDTH. These forms are routinely dropped into a 300px sidebar on a
+ * desktop screen, where a viewport media query would happily keep two columns and produce inputs
+ * eight characters wide. `cqw` asks the question that actually matters: how much room is there here.
+ */
+.plugixa-crm-form {
+  container-type: inline-size;
+}
+
+/*
+ * PIXELS, NOT EMS, AND THAT IS THE WHOLE POINT OF THIS COMMENT.
+ *
+ * `30em` here resolves against the CONTAINER'S OWN font-size, which belongs to the theme. On a block
+ * theme with fluid typography setting 22px on this element, `30em` is 660px — so a 645px-wide form
+ * with acres of room collapsed its paired fields into one column and looked broken, in a way that
+ * would have been invisible in any theme with a 16px base. A breakpoint about how much ROOM there is
+ * must not be expressed in a unit the theme controls.
+ */
+@container (max-width: 480px) {
+  .plugixa-crm-form__field--half {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Browsers without container queries: fall back to the viewport, which is right more often than not. */
+@supports not (container-type: inline-size) {
+  @media (max-width: 480px) {
+    .plugixa-crm-form__field--half {
+      grid-column: 1 / -1;
+    }
+  }
+}
+
+.plugixa-crm-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25em;
+  /* The grid owns the spacing between fields; a <p>'s own margin would double it. */
+  margin: 0;
+}
+
+.plugixa-crm-form__help {
+  font-size: 0.875em;
+  opacity: 0.85;
+}
+
+.plugixa-crm-form__heading {
+  margin: 0.5em 0 0;
+}
+
+.plugixa-crm-form__paragraph {
+  margin: 0;
+}
+
+.plugixa-crm-form__divider {
+  width: 100%;
+  margin: 0.5em 0;
+  border: 0;
+  border-top: 1px solid currentColor;
+  opacity: 0.25;
+}
+
+.plugixa-crm-form__field label {
+  font-weight: 600;
+}
+
+.plugixa-crm-form__field input,
+.plugixa-crm-form__field select,
+.plugixa-crm-form__field textarea {
+  /* Inherit rather than declare: the theme's own input styling wins, which is the point. */
+  font: inherit;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* A radio is a small square that should stay one, not stretch to the field's width. */
+.plugixa-crm-form__choice input {
+  width: auto;
+}
+
+/* The browser's default fieldset border and padding would draw a box the theme never asked for. */
+.plugixa-crm-form__choices {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25em;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-inline-size: 0;
+}
+
+.plugixa-crm-form__choices legend {
+  padding: 0;
+  font-weight: 600;
+}
+
+.plugixa-crm-form__choice {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  font-weight: 400;
+}
+
+.plugixa-crm-form__field textarea {
+  resize: vertical;
+}
+
+/* The one thing worth insisting on: a field the server rejected must be visibly the rejected one. */
+.plugixa-crm-form__field [aria-invalid='true'] {
+  outline: 2px solid currentColor;
+  outline-offset: 1px;
+}
+
+.plugixa-crm-form__intro,
+.plugixa-crm-form__consent {
+  margin-bottom: 1em;
+}
+
+.plugixa-crm-form__consent {
+  font-size: 0.875em;
+  opacity: 0.85;
+}
+
+.plugixa-crm-form__actions {
+  margin-top: 1em;
+}
+
+.plugixa-crm-form__notice,
+.plugixa-crm-form__message:not(:empty) {
+  padding: 0.75em 1em;
+  margin: 1em 0;
+  border-inline-start: 3px solid currentColor;
+  background: rgba(127, 127, 127, 0.08);
+}
+
+.plugixa-crm-form__notice--error,
+.plugixa-crm-form__message--error {
+  /* A hue rather than a fixed colour, so it reads as a warning in both light and dark themes. */
+  color: #a02020;
+}
+
+@media (prefers-color-scheme: dark) {
+  .plugixa-crm-form__notice--error,
+  .plugixa-crm-form__message--error {
+    color: #ff9b9b;
+  }
+}

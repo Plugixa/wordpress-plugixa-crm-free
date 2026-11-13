@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "plugixa-crm/lead-form",
+	"title": "CRM lead form",
+	"category": "widgets",
+	"icon": "feedback",
+	"description": "Show one of your CRM's web-to-lead forms. Submissions arrive as leads.",
+	"keywords": ["crm", "lead", "form", "contact"],
+	"textdomain": "plugixa-crm",
+	"supports": {
+		"html": false,
+		"align": ["wide", "full"],
+		"spacing": { "margin": true, "padding": true }
+	},
+	"attributes": {
+		"formId": {
+			"type": "number",
+			"default": 0
+		}
+	},
+	"editorScript": "file:./index.js",
+	"viewScript": "plugixa-crm-lead-form",
+	"style": "plugixa-crm-lead-form"
+}

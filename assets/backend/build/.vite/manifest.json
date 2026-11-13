@@ -1,0 +1,55 @@
+{
+  "_Close-CcbFY_tF.js": {
+    "file": "js/Close-CcbFY_tF.js",
+    "name": "Close",
+    "imports": [
+      "src/main.tsx"
+    ]
+  },
+  "src/main.tsx": {
+    "file": "js/main-Dd9TC7PH.js",
+    "name": "main",
+    "src": "src/main.tsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/modules/calendar/CalendarPage.tsx",
+      "src/modules/lead-capture/builder/BuilderPage.tsx"
+    ],
+    "assets": [
+      "assets/plugixa-logo-DnjmQzFj.webp",
+      "assets/plugixa-logo-dark-DF-8mZLf.webp"
+    ]
+  },
+  "src/modules/calendar/CalendarPage.tsx": {
+    "file": "js/CalendarPage-BjKz-DbG.js",
+    "name": "CalendarPage",
+    "src": "src/modules/calendar/CalendarPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_Close-CcbFY_tF.js"
+    ]
+  },
+  "src/modules/lead-capture/builder/BuilderPage.tsx": {
+    "file": "js/BuilderPage-Cg8hf5ac.js",
+    "name": "BuilderPage",
+    "src": "src/modules/lead-capture/builder/BuilderPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx",
+      "_Close-CcbFY_tF.js"
+    ]
+  },
+  "src/shell/brand/plugixa-logo-dark.webp": {
+    "file": "assets/plugixa-logo-dark-DF-8mZLf.webp",
+    "src": "src/shell/brand/plugixa-logo-dark.webp"
+  },
+  "src/shell/brand/plugixa-logo.webp": {
+    "file": "assets/plugixa-logo-DnjmQzFj.webp",
+    "src": "src/shell/brand/plugixa-logo.webp"
+  },
+  "style.css": {
+    "file": "css/main.css",
+    "src": "style.css"
+  }
+}

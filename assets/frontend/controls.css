@@ -1,0 +1,213 @@
+/**
+ * Plugixa CRM — the shared control floor for every front-end surface.
+ *
+ * WHAT AN INPUT LOOKS LIKE WHEN NOBODY ELSE HAS SAID. That is the whole job, and it exists because
+ * the assumption this plugin's front end was built on turned out to be false.
+ *
+ * The lead form and the portal both used to declare "layout only — no borders, no fonts, no button
+ * styling, because this markup lands inside somebody else's theme". The intent was right. The
+ * premise was that the THEME styles bare form elements, and block themes do not: every stylesheet
+ * Twenty Twenty-Five prints is block-scoped (`wp-block-*`, `global-styles`), and a probe for any
+ * rule matching a bare `input`, `button`, `select` or `textarea` comes back empty. So the controls
+ * fell all the way through to the user agent, and a customer portal rendered with
+ * `border: 2px outset`, a grey 3D bevel and Arial 13.33px next to the theme's Manrope 22px. Block
+ * themes are the WordPress default, so that is the common case rather than an edge one.
+ *
+ * ------------------------------------------------------------------------------------------------
+ * EVERY SELECTOR IN THIS FILE IS WRAPPED IN `:where()`, AND THAT IS THE ENTIRE DESIGN.
+ *
+ * `:where()` contributes ZERO to specificity, so every rule below scores (0,0,0) — the lowest
+ * possible weight in the cascade. Any theme rule at all, however casually written, beats it:
+ * a bare `input` selector at (0,0,1) wins; a `.entry-content input` at (0,1,1) wins; even another
+ * (0,0,0) rule wins if it comes later. Nothing here needs `!important` and nothing here can be
+ * fought.
+ *
+ * That is what the original docblock was reaching for when it said "every rule it adds is one the
+ * site owner then has to fight". It tried to get there by writing nothing — and writing nothing is
+ * what produced the bevelled grey buttons. A floor is not an override.
+ *
+ * IT IS THE MIRROR OF THE WP-ADMIN PROBLEM AND NEEDS THE OPPOSITE TOOL. In wp-admin, two
+ * stylesheets both wanted `padding` on the same input and no specificity sat between them, so the
+ * conflict had to be REMOVED — see `Core\Admin\Assets::strip_unused_admin_styles()`, which deletes
+ * WordPress's stylesheet rather than out-shouting it. Out here nobody is claiming the property at
+ * all, so it has to be SUPPLIED. Same problem viewed from the other side; do not copy either fix
+ * into the other place.
+ * ------------------------------------------------------------------------------------------------
+ *
+ * NO COLOUR IS IMPOSED. Borders are `color-mix(in srgb, currentColor …)` and the filled button uses
+ * the system `Canvas` keyword, so the palette is whatever the surrounding theme's text colour is
+ * and both follow light and dark with no media query of ours. A plugin that paints its own blue
+ * button on every site is a plugin whose forms are visibly bolted on.
+ *
+ * SCOPE. Every selector sits inside one of the three surface wrappers, so this file cannot reach a
+ * control that belongs to the theme or to another plugin. It is loaded as a DEPENDENCY of the three
+ * feature stylesheets (see `Core\Frontend\ControlAssets`), never enqueued directly — so a page with
+ * none of the shortcodes on it loads none of this.
+ */
+
+:where(.plugixa-crm-form, .plugixa-crm-portal, .plugixa-crm-kb) {
+	/* One border colour, one radius, one control height — so the three surfaces agree without
+	   repeating the values, and a site can retune all of it from a single declaration. */
+	--pxc-border: color-mix(in srgb, currentColor 25%, transparent);
+	--pxc-border-strong: color-mix(in srgb, currentColor 45%, transparent);
+	--pxc-fill: color-mix(in srgb, currentColor 12%, transparent);
+	--pxc-radius: 0.375em;
+	--pxc-pad-y: 0.55em;
+	--pxc-pad-x: 0.75em;
+}
+
+/* ------------------------------------------------------------------ text controls */
+
+:where(.plugixa-crm-form, .plugixa-crm-portal, .plugixa-crm-kb) :where(input, select, textarea) {
+	/*
+	 * FIRST, AND IT WAS THE ORIGINAL BUG. The old stylesheets set `font: inherit` on inputs and
+	 * never on buttons, which is why the portal's tabs rendered in Arial 13.33px on a page whose
+	 * body was Manrope 22px. Everything below is cosmetic; this line is the one that makes a
+	 * control look like it belongs to the page it is on.
+	 */
+	font: inherit;
+	color: inherit;
+
+	box-sizing: border-box;
+	width: 100%;
+	padding: var(--pxc-pad-y) var(--pxc-pad-x);
+	border: 1px solid var(--pxc-border);
+	border-radius: var(--pxc-radius);
+
+	/* Transparent rather than white: on a dark theme a white field is a hole in the page. */
+	background-color: transparent;
+}
+
+/* A tick box is a small square and must stay one, whatever the rule above said about width. */
+:where(.plugixa-crm-form, .plugixa-crm-portal, .plugixa-crm-kb)
+	:where(input[type='checkbox'], input[type='radio']) {
+	width: auto;
+	padding: 0;
+	border: 0;
+
+	/* One line instead of rebuilding a checkbox out of pseudo-elements. It tints the browser's own
+	   control, so it keeps every accessibility affordance the native one has. */
+	accent-color: currentColor;
+}
+
+:where(.plugixa-crm-form, .plugixa-crm-portal, .plugixa-crm-kb) :where(textarea) {
+	min-height: 6em;
+	resize: vertical;
+}
+
+/* The arrow the UA draws for a select is its own; only the box is ours. */
+:where(.plugixa-crm-form, .plugixa-crm-portal, .plugixa-crm-kb) :where(select) {
+	appearance: auto;
+}
+
+/* ------------------------------------------------------------------------ buttons */
+
+:where(.plugixa-crm-form, .plugixa-crm-portal, .plugixa-crm-kb) :where(button) {
+	font: inherit;
+	color: inherit;
+
+	box-sizing: border-box;
+	padding: var(--pxc-pad-y) calc(var(--pxc-pad-x) * 1.25);
+	border: 1px solid var(--pxc-border-strong);
+	border-radius: var(--pxc-radius);
+	background-color: transparent;
+	cursor: pointer;
+
+	/* A button next to a field should not be taller than it. */
+	line-height: 1.2;
+}
+
+/*
+ * THE ONE EMPHASISED CONTROL ON THE PAGE, because a form needs somewhere for the eye to land.
+ *
+ * IT IS A TINT, NOT A SOLID FILL, AND THE REASON IS A CSS FACT WORTH WRITING DOWN. The obvious
+ * version is a solid button carrying the theme's own ink with reversed text:
+ *
+ *     button { background: currentColor; color: Canvas; }
+ *
+ * That renders white on white. `currentColor` in `background` resolves against the element's OWN
+ * computed `color`, which the very next declaration has just set to Canvas — so the background
+ * becomes Canvas too and the button disappears.
+ *
+ * The obvious fix does not work either, and this one cost a round trip through the browser to find:
+ *
+ *     .wrapper { --ink: currentColor; }
+ *     button   { background: var(--ink); color: Canvas; }   <-- STILL white on white
+ *
+ * An unregistered custom property stores a TOKEN STREAM, not a computed value. `--ink` does not
+ * hold "the wrapper's black"; it holds the literal word `currentColor`, which `var()` pastes into
+ * the button and which then resolves against the BUTTON's colour. The indirection changes nothing.
+ * (`@property` with `syntax: '<color>'` would compute it — at the cost of resting the only
+ * emphasised control in the plugin on a feature whose edge behaviour is subtle.)
+ *
+ * A tint of the inherited ink sidesteps the whole problem: the text keeps inheriting, so there is
+ * no contrast to compute and nothing to reverse. It reads as the primary action in a light theme
+ * and in a dark one, and — being a fraction of the theme's own colour — it imposes no hue, which
+ * this file exists not to do.
+ */
+:where(.plugixa-crm-form, .plugixa-crm-portal, .plugixa-crm-kb)
+	:where(button[type='submit'], .plugixa-crm-form__submit) {
+	background-color: var(--pxc-fill);
+	border-color: var(--pxc-border-strong);
+	font-weight: 600;
+}
+
+:where(.plugixa-crm-form, .plugixa-crm-portal, .plugixa-crm-kb)
+	:where(button[type='submit'], .plugixa-crm-form__submit):hover {
+	background-color: color-mix(in srgb, currentColor 20%, transparent);
+}
+
+:where(.plugixa-crm-form, .plugixa-crm-portal, .plugixa-crm-kb) :where(button):hover {
+	border-color: var(--pxc-ink);
+}
+
+/* ------------------------------------------------------------------------- states */
+
+/*
+ * A FOCUS RING, BECAUSE SETTING A BORDER TOOK THE DEFAULT ONE AWAY.
+ *
+ * Browsers suppress their own focus ring on a control that has been given a border, so every rule
+ * above is also a rule that removes the only visible indication of where the keyboard is. Putting
+ * it back is not optional — it is the difference between a form somebody can fill in without a
+ * mouse and one they cannot.
+ *
+ * `:focus-visible`, not `:focus`: a ring that appears on every mouse click reads as a bug and gets
+ * removed by the next person.
+ */
+:where(.plugixa-crm-form, .plugixa-crm-portal, .plugixa-crm-kb)
+	:where(input, select, textarea, button, a):focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+
+:where(.plugixa-crm-form, .plugixa-crm-portal, .plugixa-crm-kb)
+	:where(input, select, textarea):hover:not(:disabled) {
+	border-color: var(--pxc-border-strong);
+}
+
+:where(.plugixa-crm-form, .plugixa-crm-portal, .plugixa-crm-kb)
+	:where(input, select, textarea, button):disabled {
+	opacity: 0.55;
+	cursor: not-allowed;
+}
+
+/*
+ * A READ-ONLY FIELD MUST NOT LOOK EDITABLE. The portal shows a customer their email address and
+ * refuses to let them change it — it is the key linking their sign-in to their record — and with
+ * every field sharing one appearance, the only way to discover that was to click into it and try.
+ * A tint and the same border as an inactive control say it before they do.
+ *
+ * Not `:disabled`: a disabled input is skipped by keyboard navigation and often unreadable to a
+ * screen reader, and this value is something the customer is meant to READ.
+ */
+:where(.plugixa-crm-form, .plugixa-crm-portal, .plugixa-crm-kb)
+	:where(input, textarea):read-only:not([type='checkbox'], [type='radio'], [type='submit']) {
+	background-color: var(--pxc-fill);
+	cursor: default;
+}
+
+/* A placeholder must be readable and must not be mistaken for a filled-in value. */
+:where(.plugixa-crm-form, .plugixa-crm-portal, .plugixa-crm-kb) ::placeholder {
+	color: inherit;
+	opacity: 0.55;
+}

@@ -1,0 +1,115 @@
+/**
+ * Plugixa CRM — public help centre.
+ *
+ * DELIBERATELY SMALL AND MOSTLY STRUCTURAL. This renders inside somebody's theme, on a page they
+ * chose, and unlike the CRM application it is meant to look like part of their site rather than like
+ * part of a CRM. So: no colours of its own beyond a couple of borders that inherit `currentColor`,
+ * no font stack, no background — layout and spacing only, and everything else left to the theme.
+ *
+ * That is the opposite decision from `[plugixa_crm_app]`, which strips the theme entirely. The
+ * difference is what each one is: an application has to own its surface, and a help article is
+ * content.
+ *
+ * "EVERYTHING ELSE LEFT TO THE THEME" HAS A FLOOR UNDER IT, and it is `controls.css`, declared as a
+ * dependency of this stylesheet. The search box and its button would otherwise render in raw
+ * user-agent chrome on any block theme, because block themes style no bare form elements at all.
+ * That floor is written entirely in `:where()`, so a theme that does style its own inputs still
+ * wins — leaving it to the theme remains true wherever the theme has an opinion.
+ */
+
+.plugixa-crm-kb {
+	margin: 0 0 2em;
+}
+
+/* ------------------------------------------------------------------ search */
+
+.plugixa-crm-kb__search {
+	display: flex;
+	gap: 0.5em;
+	margin: 0 0 1.5em;
+	/* The box and its button are one control to a reader; keeping them from stretching to the full
+	   width of a wide article column is what makes them read that way. */
+	max-width: 34em;
+}
+
+.plugixa-crm-kb__search input[type='search'] {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.plugixa-crm-kb__search button {
+	flex: 0 0 auto;
+}
+
+/* -------------------------------------------------------------- categories */
+
+.plugixa-crm-kb__categories ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5em 1em;
+	margin: 0 0 1.5em;
+	padding: 0;
+	list-style: none;
+}
+
+.plugixa-crm-kb__categories li.is-current a {
+	font-weight: 700;
+}
+
+.plugixa-crm-kb__count {
+	opacity: 0.6;
+	font-size: 0.85em;
+}
+
+/* -------------------------------------------------------------- the list */
+
+.plugixa-crm-kb__list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.plugixa-crm-kb__item {
+	padding: 0 0 1em;
+	margin: 0 0 1em;
+	/* currentColor at low alpha, so the rule reads correctly on a light or a dark theme without
+	   this file needing to know which one it landed in. */
+	border-bottom: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+}
+
+.plugixa-crm-kb__item > a {
+	font-size: 1.1em;
+	font-weight: 600;
+}
+
+.plugixa-crm-kb__excerpt {
+	margin: 0.25em 0 0;
+	opacity: 0.8;
+}
+
+/* ------------------------------------------------------------- one article */
+
+.plugixa-crm-kb__title {
+	margin-top: 0;
+}
+
+.plugixa-crm-kb__body img {
+	max-width: 100%;
+	height: auto;
+}
+
+/* An article body is staff-authored HTML and may well contain a wide table. Let it scroll inside
+   its own box rather than pushing the whole page sideways on a phone. */
+.plugixa-crm-kb__body table {
+	display: block;
+	max-width: 100%;
+	overflow-x: auto;
+}
+
+.plugixa-crm-kb__back {
+	margin-top: 2em;
+}
+
+.plugixa-crm-kb__empty {
+	opacity: 0.8;
+}
