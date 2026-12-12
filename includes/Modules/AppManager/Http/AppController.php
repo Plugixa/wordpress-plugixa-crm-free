@@ -89,8 +89,9 @@ final class AppController extends RestController {
 
 		return $this->ok(
 			array(
-				'apps'       => $this->catalogue->all(),
-				'categories' => AppState::CATEGORIES,
+				'apps'            => $this->catalogue->all(),
+				'categories'      => AppState::categories(),
+				'category_labels' => $this->category_labels(),
 			)
 		);
 	}
@@ -110,9 +111,22 @@ final class AppController extends RestController {
 
 		return $this->ok(
 			array(
-				'apps'       => $result,
-				'categories' => AppState::CATEGORIES,
+				'apps'            => $result,
+				'categories'      => AppState::categories(),
+				'category_labels' => $this->category_labels(),
 			)
 		);
+	}
+
+	/**
+	 * Tab labels for drawers a module set adds (`plugixa_crm_app_category_labels`), translated here
+	 * because the screen's own switch only knows the core drawers.
+	 *
+	 * @return array<string, string>
+	 */
+	private function category_labels(): array {
+		$labels = apply_filters( 'plugixa_crm_app_category_labels', array() );
+
+		return is_array( $labels ) ? array_map( 'strval', $labels ) : array();
 	}
 }

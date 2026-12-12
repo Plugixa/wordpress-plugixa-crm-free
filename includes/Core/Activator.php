@@ -65,16 +65,12 @@ final class Activator {
 		self::ensure_module_hooks();
 
 		/*
-		 * The example content, on activation only.
+		 * The example content: everything missing, on activation.
 		 *
-		 * NOT in migrate(), unlike the sales pipeline. The pipeline is seeded there because an
-		 * Opportunities screen with no pipeline cannot create anything — the product is broken
-		 * without it. Examples are not load-bearing in that way, and putting twenty-four rows back
-		 * on every version change would fight a user who deliberately cleared them out.
-		 *
-		 * The cost of that choice is that a site updated by file copy never gets them, since
-		 * WordPress fires no activation hook on update. That is what the Restore button in
-		 * Settings -> Example content is for; it reaches the same Seeder.
+		 * Activation restores every missing example, purged ones included. A migration (version or module
+		 * change, no activation) only seeds keys the site has never been given, via Seeder::seed_new():
+		 * putting purged examples back on every version change would fight a user who deliberately
+		 * cleared them out. The Restore button in Settings -> Example content reaches the same Seeder.
 		 */
 		( new Seeder() )->restore();
 
@@ -144,6 +140,10 @@ final class Activator {
 		// migration complete; dbDelta is idempotent, so running again costs a few SHOW queries.
 		update_option( self::VERSION_OPTION, PLUGIXA_CRM_VERSION );
 		update_option( self::MODULES_OPTION, self::fingerprint( $modules ), false );
+
+		// Examples that came with a module this site never had (Free -> Pro in place). Only keys the
+		// site has never been given: see Seeder::seed_new() for why purged ones are not put back.
+		( new Seeder() )->seed_new();
 
 		return true;
 	}

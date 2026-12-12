@@ -44,7 +44,6 @@ final class Strings {
 			'app_none_in_category'     => __( 'Nothing here yet.', 'plugixa-crm' ),
 			'app_off_via_dependency'   => __( 'Off because something it needs is off.', 'plugixa-crm' ),
 			'app_toggle_failed'        => __( 'That could not be changed', 'plugixa-crm' ),
-			'nav_sales'                => __( 'Sales', 'plugixa-crm' ),
 			'pro_apps_link'            => __( 'See what Pro adds', 'plugixa-crm' ),
 			'pro_apps_more'            => __( 'More apps come with Pro.', 'plugixa-crm' ),
 		);

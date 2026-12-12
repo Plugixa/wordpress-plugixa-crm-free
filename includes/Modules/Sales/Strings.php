@@ -28,7 +28,6 @@ final class Strings {
 	 */
 	public static function all(): array {
 		return array(
-			'board'                         => __( 'Board', 'plugixa-crm' ),
 			'created_in'                    => __( 'Created in', 'plugixa-crm' ),
 			'list'                          => __( 'List', 'plugixa-crm' ),
 			'list_empty_opportunities'      => __( 'No opportunities yet', 'plugixa-crm' ),
@@ -42,7 +41,6 @@ final class Strings {
 			'pipeline'                      => __( 'Pipeline', 'plugixa-crm' ),
 			'search_opportunities'          => __( 'Search opportunities…', 'plugixa-crm' ),
 			'section_stage_amount'          => __( 'Stage and amount', 'plugixa-crm' ),
-			'stage'                         => __( 'Stage', 'plugixa-crm' ),
 			'stage_history'                 => __( 'Stage history', 'plugixa-crm' ),
 		);
 	}

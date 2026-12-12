@@ -8,6 +8,7 @@ declare( strict_types = 1 );
 namespace PlugixaCrm\Core\Admin;
 
 use PlugixaCrm\Core\App\Bundle;
+use PlugixaCrm\Core\Security\Capabilities;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -25,6 +26,22 @@ final class Admin {
 
 	public function register_hooks(): void {
 		add_action( 'admin_menu', array( $this, 'add_menu' ) );
+
+		// WooCommerce sends every user without `edit_posts` from wp-admin to My Account, and hides their
+		// admin bar. A CRM user granted access on the Users screen is very often a Subscriber, so with
+		// WooCommerce active they could not reach the CRM at all (Linux E2E, 2026-12-11). Only the CRM
+		// capability lifts it: a shop customer is still sent to My Account, a portal user too.
+		add_filter( 'woocommerce_prevent_admin_access', array( $this, 'let_crm_users_in' ) );
+		add_filter( 'woocommerce_disable_admin_bar', array( $this, 'let_crm_users_in' ) );
+	}
+
+	/**
+	 * WooCommerce's "keep this user out" verdict, lifted for users who may use the CRM.
+	 *
+	 * @param mixed $prevent WooCommerce's verdict.
+	 */
+	public function let_crm_users_in( mixed $prevent ): bool {
+		return (bool) $prevent && ! current_user_can( Capabilities::MANAGE );
 	}
 
 	public function add_menu(): void {

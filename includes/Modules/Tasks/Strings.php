@@ -28,13 +28,11 @@ final class Strings {
 	 */
 	public static function all(): array {
 		return array(
-			'complete'              => __( 'Complete', 'plugixa-crm' ),
 			'date_completed'        => __( 'Date Completed', 'plugixa-crm' ),
 			'edit_task'             => __( 'Edit task', 'plugixa-crm' ),
 			'list_empty_tasks'      => __( 'No tasks yet', 'plugixa-crm' ),
 			'list_empty_tasks_hint' => __( 'A task is something somebody has to do, with a due date and the record it is about.', 'plugixa-crm' ),
 			'my_tasks'              => __( 'My tasks', 'plugixa-crm' ),
-			'new_task'              => __( 'New task', 'plugixa-crm' ),
 			'no_due_date'           => __( 'No due date', 'plugixa-crm' ),
 			'no_tasks_assigned'     => __( 'Nothing assigned to you.', 'plugixa-crm' ),
 			'search_tasks'          => __( 'Search tasks…', 'plugixa-crm' ),

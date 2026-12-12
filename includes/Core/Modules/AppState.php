@@ -40,6 +40,36 @@ final class AppState {
 	public const CATEGORIES = array( 'core', 'sales', 'activities', 'support', 'marketing', 'insight', 'configuration', 'tools' );
 
 	/**
+	 * The drawers, with any a module set adds — `plugixa_crm_app_categories`.
+	 *
+	 * A FILTER, SO A MODULE SET CAN ADD ITS OWN DRAWERS. Core lists only the drawers its own modules
+	 * file into; a drawer no loaded module uses would show up empty. The filter is applied once and
+	 * kept, so this stays a constant-time read on the boot path.
+	 * `core` and `tools` always survive it: `core` is where the always-on apps go, and `tools` is the
+	 * fallback ModuleRegistry files an unknown category under.
+	 *
+	 * @return string[]
+	 */
+	public static function categories(): array {
+		static $categories = null;
+
+		if ( null === $categories ) {
+			$filtered   = apply_filters( 'plugixa_crm_app_categories', self::CATEGORIES );
+			$categories = array_values(
+				array_unique(
+					array_merge(
+						array( 'core' ),
+						array_map( 'strval', is_array( $filtered ) ? $filtered : self::CATEGORIES ),
+						array( 'tools' )
+					)
+				)
+			);
+		}
+
+		return $categories;
+	}
+
+	/**
 	 * The stored map, read once per request.
 	 *
 	 * @var array<string, bool>|null

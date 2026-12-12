@@ -30,7 +30,6 @@ final class Strings {
 		return array(
 			'add_company'              => __( 'Add company', 'plugixa-crm' ),
 			'add_email'                => __( 'Add another email…', 'plugixa-crm' ),
-			'billing_address'          => __( 'Billing address', 'plugixa-crm' ),
 			'birthday'                 => __( 'Birthday', 'plugixa-crm' ),
 			'companies'                => __( 'Companies', 'plugixa-crm' ),
 			'email_addresses'          => __( 'Email addresses', 'plugixa-crm' ),
@@ -53,7 +52,6 @@ final class Strings {
 			'search_accounts'          => __( 'Search accounts…', 'plugixa-crm' ),
 			'search_contacts'          => __( 'Search contacts…', 'plugixa-crm' ),
 			'section_classification'   => __( 'Classification', 'plugixa-crm' ),
-			'shipping_address'         => __( 'Shipping address', 'plugixa-crm' ),
 			'sic_code'                 => __( 'SIC code', 'plugixa-crm' ),
 			'subsidiaries'             => __( 'Subsidiaries', 'plugixa-crm' ),
 		);

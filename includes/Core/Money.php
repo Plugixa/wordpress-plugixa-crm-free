@@ -46,11 +46,27 @@ final class Money {
 	/**
 	 * Round an amount to its currency's scale.
 	 *
+	 * PRE-ROUNDED TO 15 SIGNIFICANT DIGITS FIRST, BECAUSE PHP 8.4 STOPPED DOING IT. Up to 8.3,
+	 * `round()` quietly pre-rounded its input, so `2.5 * 19.99` — which is stored as
+	 * 49.974999999999994 — still rounded to 49.98. PHP 8.4 removed that step and the same line
+	 * comes out at 49.97: one cent, on the same document, depending on the server's PHP version.
+	 * Rounding to 15 significant digits (the precision a double actually carries) restores the
+	 * decimal the user typed, and the result is identical on 8.2, 8.3 and 8.4. Arithmetic, not
+	 * `sprintf()`, so a locale's decimal comma can never get into it.
+	 *
 	 * @param float  $amount   The amount.
 	 * @param string $currency ISO 4217 code.
 	 */
 	public static function round( float $amount, string $currency ): float {
-		return round( $amount, self::scale( $currency ) );
+		$scale = self::scale( $currency );
+
+		if ( 0.0 === $amount || ! is_finite( $amount ) ) {
+			return round( $amount, $scale );
+		}
+
+		$significant = 14 - (int) floor( log10( abs( $amount ) ) );
+
+		return round( round( $amount, $significant ), $scale );
 	}
 
 	/**

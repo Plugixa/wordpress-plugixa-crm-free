@@ -2,9 +2,9 @@
 Contributors: zakaria04, freemius
 Tags: crm, contacts, leads, sales pipeline, help desk
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.0.3
+Stable tag: 2.0.0
 License: GPLv2
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -280,23 +280,14 @@ Privacy statements: https://www.ecb.europa.eu/services/data-protection/privacy-s
 
 == Source Code ==
 
-The complete human-readable source for the compiled JavaScript and CSS ships inside this plugin, with pinned dependencies (package.json + package-lock.json):
+The human-readable source of every compiled file ships inside this plugin, with pinned dependencies (package.json and package-lock.json):
 
-* Admin app: assets/backend/app/ (React 19, Material UI 9, TanStack Query 5, React Router 6, React Hook Form, Recharts; TypeScript 5, Vite 8), built to assets/backend/build/
-* Public app: assets/frontend/app/ (React 19, Material UI 9, Emotion; TypeScript 5, Vite 8), built to assets/frontend/build/
+* Admin app: assets/backend/app/ (React 19, Material UI 9, TanStack Query 5, React Router 6, Recharts; TypeScript 5, Vite 8), built to assets/backend/build/
+* Public app: assets/frontend/app/ (React 19, Material UI 9; TypeScript 5, Vite 8), built to assets/frontend/build/
 
-Build with Node.js 20+: in each of those directories run `npm install` then `npm run build`. Both builds run `tsc --noEmit` before Vite, so they type-check as well as compile.
+To build, run `npm install` then `npm run build` in each of those folders (Node.js 20 or later). The other front-end files (assets/frontend/*.css, the small JavaScript files beside them and the lead form block in assets/frontend/block/) are not compiled.
 
-They are separate projects on purpose. The admin app carries the data grid, the scheduler and the charting library and comes to about 1.5 MB; the public app has none of them, so a page carrying a contact form downloads about 135 KB gzipped rather than the CRM.
-
-Some front-end assets are not compiled at all: assets/frontend/*.css and the small plain-JavaScript files beside them, plus the Gutenberg block that places the lead form (assets/frontend/block/), which is written against WordPress's own editor APIs with no build step.
-
-The `[plugixa_crm_app]` shortcode mounts the compiled ADMIN app, because it is the admin app on a different page. It loads nothing at all for a visitor who does not hold the CRM capability.
-
-Bundled PHP libraries, all shipped as readable source under vendor/:
-
-* Freemius WordPress SDK (GPL-3.0-only): the opt-in and account screens described under External services.
-* psr/container (MIT): the service container interface.
+Bundled PHP libraries, as readable source under vendor/: the Freemius WordPress SDK (GPL-3.0-only) and psr/container (MIT).
 
 == Screenshots ==
 
@@ -318,6 +309,18 @@ Bundled PHP libraries, all shipped as readable source under vendor/:
 
 == Changelog ==
 
+= 2.0.0 =
+* Speed: with WooCommerce active, CRM screens no longer load WooCommerce's command palette, which brought the block editor along with it. Pages are about half the size and open close to two seconds sooner.
+* Example content: examples that arrive with an update are added straight away, without deactivating and reactivating the plugin. Examples you deleted are not brought back.
+
+= 1.1.1 =
+* WooCommerce: a user given access to the CRM is no longer sent to My Account when they open wp-admin. WooCommerce keeps users without editing rights out of wp-admin, which locked out CRM users with the Subscriber role.
+* Currency rates: a currency with no rate now says that its totals count one for one with yours.
+
+= 1.1.0 =
+* Rounding: a line total no longer depends on the server's PHP version. PHP 8.4 changed how round() treats a figure like 2.5 x 19.99, which came out one cent lower than on PHP 8.3. Every amount now rounds the same on both.
+* Tested with WordPress 7.2.
+
 = 1.0.3 =
 * Initial release.
 * Records: accounts, contacts, leads, opportunities, tasks, calls, meetings and cases, stored in the CRM's own database tables rather than as posts.
@@ -335,6 +338,15 @@ Bundled PHP libraries, all shipped as readable source under vendor/:
 * A React admin application that also runs on the front end through a shortcode, with a search box that finds records and screens alike: press "/" from anywhere to open it.
 
 == Upgrade Notice ==
+
+= 2.0.0 =
+CRM screens load faster when WooCommerce is active.
+
+= 1.1.1 =
+CRM users with the Subscriber role can open the CRM again when WooCommerce is active.
+
+= 1.1.0 =
+Amounts now round the same on every PHP version.
 
 = 1.0.3 =
 Initial release.

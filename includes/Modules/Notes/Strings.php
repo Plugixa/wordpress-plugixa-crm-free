@@ -34,7 +34,6 @@ final class Strings {
 			'no_trashed_notes'         => __( 'Nothing in the trash.', 'plugixa-crm' ),
 			'note_customer_visible'    => __( 'Customer can see this', 'plugixa-crm' ),
 			'note_share_with_customer' => __( 'Show this to the customer in the portal', 'plugixa-crm' ),
-			'notes'                    => __( 'Notes', 'plugixa-crm' ),
 			'write_a_note'             => __( 'Write a note…', 'plugixa-crm' ),
 		);
 	}

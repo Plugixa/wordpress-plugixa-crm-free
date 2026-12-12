@@ -55,7 +55,6 @@ final class Strings {
 			'media_library_copy'         => __( 'private copy from the media library', 'plugixa-crm' ),
 			'media_library_title'        => __( 'Choose from the media library', 'plugixa-crm' ),
 			'media_library_use'          => __( 'Use this file', 'plugixa-crm' ),
-			'new_document'               => __( 'New document', 'plugixa-crm' ),
 			'new_folder'                 => __( 'New folder', 'plugixa-crm' ),
 			'no_file_chosen'             => __( 'No file chosen', 'plugixa-crm' ),
 			'no_linked_documents'        => __( 'No documents linked to this record yet.', 'plugixa-crm' ),

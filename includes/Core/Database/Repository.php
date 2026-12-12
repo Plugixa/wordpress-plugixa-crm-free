@@ -200,6 +200,49 @@ abstract class Repository {
 	}
 
 	/**
+	 * Several live rows by primary key, keyed by id, in one query.
+	 *
+	 * For a list that decorates each row with a related record: one call per page instead of one `find()`
+	 * per row. NOT through query(), on purpose — that carries the ACL seam, and a figure worked out from a
+	 * related row (what is still owed on an invoice) must not change with who is looking at it.
+	 *
+	 * @param int[] $ids Rows to load. Unknown and trashed ids are simply absent from the answer.
+	 *
+	 * @return array<int, array<string, mixed>>
+	 */
+	public function find_many( array $ids ): array {
+		$ids = array_values( array_unique( array_filter( array_map( 'intval', $ids ) ) ) );
+
+		if ( ! $ids ) {
+			return array();
+		}
+
+		global $wpdb;
+
+		[ $lowest, $highest, $set ] = InList::ids( $ids );
+
+		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- custom table, no object cache to read from.
+		$rows = $wpdb->get_results(
+			$wpdb->prepare(
+				'SELECT * FROM %i WHERE id BETWEEN %d AND %d AND FIND_IN_SET( id, %s ) AND deleted_at IS NULL',
+				$this->table_name(),
+				$lowest,
+				$highest,
+				$set
+			),
+			ARRAY_A
+		);
+
+		$out = array();
+
+		foreach ( (array) $rows as $row ) {
+			$out[ (int) $row['id'] ] = $row;
+		}
+
+		return $out;
+	}
+
+	/**
 	 * Find one live row by primary key.
 	 *
 	 * Soft-deleted rows are invisible here by default, so no caller can leak a trashed

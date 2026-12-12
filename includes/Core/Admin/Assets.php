@@ -99,6 +99,7 @@ final class Assets {
 
 	public function register_hooks(): void {
 		add_action( 'current_screen', array( $this, 'skip_command_palette' ) );
+		add_action( 'admin_print_scripts', array( $this, 'drop_palette_scripts' ), 1 );
 		add_action( 'admin_enqueue_scripts', array( $this, 'enqueue' ) );
 		add_filter( 'print_styles_array', array( $this, 'strip_unused_admin_styles' ) );
 		add_filter( 'admin_body_class', array( $this, 'mark_body' ) );
@@ -121,6 +122,57 @@ final class Assets {
 		if ( is_object( $screen ) && isset( $screen->id ) && str_contains( (string) $screen->id, 'plugixa-crm' ) ) {
 			remove_action( 'admin_enqueue_scripts', 'wp_enqueue_command_palette_assets' );
 		}
+	}
+
+	/**
+	 * Leave OTHER plugins' command palette scripts off the CRM screen too.
+	 *
+	 * skip_command_palette() removes WordPress's own, but a plugin can add commands of its own, and its
+	 * script needs `wp-commands` — which pulls the same block editor, components and core-data back in.
+	 * WooCommerce does exactly that: with Woo active the 3.3 MB was back on every CRM page (dashboard
+	 * 4.7 s cold against 4.0 s with Woo off, ERP stress pass 2026-12-11). Its action is hooked through an
+	 * object we cannot name, so the scripts are taken out of the queue instead: anything that needs
+	 * `wp-commands`, directly or through its own dependencies. Nothing on this screen uses the palette.
+	 *
+	 * On `admin_print_scripts` at priority 1, after every enqueue and before print_head_scripts (20).
+	 */
+	public function drop_palette_scripts(): void {
+		if ( ! $this->on_crm_screen ) {
+			return;
+		}
+
+		$scripts = wp_scripts();
+		$memo    = array();
+
+		foreach ( $scripts->queue as $handle ) {
+			if ( self::needs( $scripts, (string) $handle, 'wp-commands', $memo ) ) {
+				wp_dequeue_script( $handle );
+			}
+		}
+	}
+
+	/**
+	 * Whether $handle depends on $target, at any depth.
+	 *
+	 * @param \WP_Scripts          $scripts Registry.
+	 * @param string               $handle  Script to ask about.
+	 * @param string               $target  The dependency looked for.
+	 * @param array<string, bool>  $memo    Answers so far; a handle being walked counts as false, which ends cycles.
+	 */
+	private static function needs( \WP_Scripts $scripts, string $handle, string $target, array &$memo ): bool {
+		if ( isset( $memo[ $handle ] ) ) {
+			return $memo[ $handle ];
+		}
+
+		$memo[ $handle ] = false;
+
+		foreach ( (array) ( $scripts->registered[ $handle ]->deps ?? array() ) as $dep ) {
+			if ( $dep === $target || self::needs( $scripts, (string) $dep, $target, $memo ) ) {
+				return $memo[ $handle ] = true;
+			}
+		}
+
+		return false;
 	}
 
 	/**

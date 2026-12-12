@@ -136,6 +136,33 @@ final class Seeder {
 	 * @return array<string, int> Group => how many were created.
 	 */
 	public function restore(): array {
+		return $this->seed( false );
+	}
+
+	/**
+	 * Insert only the examples this site has NEVER been given: keys absent from the map.
+	 *
+	 * Run on every successful migration, so examples that arrive with new modules reach a site
+	 * updated in place, where no activation hook fires. The case that needed it: a Free site
+	 * replaced by Pro got the Pro tables but none of the Pro examples, so Settings -> Example content
+	 * showed twelve missing until somebody reactivated the plugin (Free->Pro test 2026-12-11, L2).
+	 *
+	 * An example the site was given and then purged is still in the map, so it is NOT put back here.
+	 * That stays the Restore button's job, because re-creating it on every version change would
+	 * fight a user who deliberately cleared it out.
+	 *
+	 * @return array<string, int> Group => how many were created.
+	 */
+	public function seed_new(): array {
+		return $this->seed( true );
+	}
+
+	/**
+	 * @param bool $only_new Skip every key the map already holds, whether or not its row survives.
+	 *
+	 * @return array<string, int> Group => how many were created.
+	 */
+	private function seed( bool $only_new ): array {
 		$map      = $this->map();
 		$restored = array();
 
@@ -144,6 +171,10 @@ final class Seeder {
 			$key   = (string) $example['key'];
 
 			$restored[ $group ] = $restored[ $group ] ?? 0;
+
+			if ( $only_new && array_key_exists( $key, $map ) ) {
+				continue;
+			}
 
 			if ( $this->exists( (string) ( $example['table'] ?? '' ), (int) ( $map[ $key ] ?? 0 ) ) ) {
 				continue;

@@ -28,7 +28,6 @@ final class Strings {
 	 */
 	public static function all(): array {
 		return array(
-			'direction'             => __( 'Direction', 'plugixa-crm' ),
 			'direction_inbound'     => __( 'Inbound', 'plugixa-crm' ),
 			'direction_outbound'    => __( 'Outbound', 'plugixa-crm' ),
 			'dur_10m'               => __( '10m', 'plugixa-crm' ),

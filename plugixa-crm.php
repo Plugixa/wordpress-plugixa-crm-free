@@ -4,7 +4,7 @@
  * Plugin Name: Plugixa CRM
  * Plugin URI: https://www.plugixa.com/plugins/plugixa-crm
  * Description: A modular enterprise CRM for WordPress — accounts, contacts, leads, opportunities, activities and calendar, with a React admin application.
- * Version: 1.0.3
+ * Version: 2.0.0
  * Author: Plugixa
  * Author URI: https://plugixa.com
  * License: GPL-2.0
@@ -33,7 +33,7 @@ declare (strict_types = 1);
 if ( !defined( 'ABSPATH' ) ) {
     exit;
 }
-define( 'PLUGIXA_CRM_VERSION', '1.0.3' );
+define( 'PLUGIXA_CRM_VERSION', '2.0.0' );
 define( 'PLUGIXA_CRM_PATH', plugin_dir_path( __FILE__ ) );
 define( 'PLUGIXA_CRM_URL', plugin_dir_url( __FILE__ ) );
 define( 'PLUGIXA_CRM_BASENAME', plugin_basename( __FILE__ ) );

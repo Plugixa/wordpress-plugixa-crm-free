@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * Drops the tables left behind by the six add-on plugins the CRM used to host.
+ * Drops the tables left behind by the add-on plugins the CRM used to host.
  *
  * WHY THIS EXISTS AT ALL. Between 3.0 and 3.2 some features lived in separate add-on plugins —
  * `plugixa-billing`, `-inventory`, `-purchasing`, `-projects`, `-advanced`, `-scheduler` — and every
@@ -35,10 +35,14 @@ if ( ! defined( 'ABSPATH' ) ) {
  * every name is checked against what the installed modules actually declare, and anything claimed is
  * refused and reported rather than dropped. The list is the intent; the modules are the authority.
  *
- * THIS IS DESTRUCTIVE AND DELIBERATELY SO. The decision taken was to drop this data rather than
- * carry it: products, quotes, invoices and payments were features in CRM 2.x, so live
- * wordpress.org installs do have rows here, and they are being discarded rather than exported. That
- * was an explicit product call, not an oversight.
+ * ONLY THE SCHEDULER PACK'S NAMES ARE LISTED, AND NO OTHER NAME MAY BE ADDED. The other old packs'
+ * bare names (`products`, `invoices`, `warehouses`, `suppliers`, `projects`...) can still hold a
+ * site's live data, and the safety check below only spares a name a module LOADED IN THIS REQUEST
+ * claims: a module that is not loaded on a given site does not protect its tables. Dropping a table
+ * here is therefore safe only for a name nothing can own any more.
+ *
+ * THIS IS DESTRUCTIVE AND DELIBERATELY SO for what is left: scheduler data is discarded rather than
+ * exported. That was an explicit product call, not an oversight.
  */
 final class LegacyCleanup {
 
@@ -71,59 +75,6 @@ final class LegacyCleanup {
 	 */
 	private static function legacy_tables(): array {
 		return array(
-			// plugixa-billing — the nine money modules.
-			'products',
-			'product_categories',
-			'brands',
-			'tax_classes',
-			'quotes',
-			'quote_lines',
-			'sales_orders',
-			'sales_order_lines',
-			'invoices',
-			'invoice_lines',
-			'credit_notes',
-			'credit_note_lines',
-			'payments',
-			'payment_allocations',
-			'payment_requests',
-			'payment_request_invoices',
-			'subscriptions',
-			'subscription_lines',
-			'subscription_periods',
-
-			// plugixa-inventory.
-			'warehouses',
-			'inventory_transactions',
-			'inventory_numbers',
-			'inventory_documents',
-			'inventory_document_lines',
-			'attributes',
-			'attribute_options',
-			'product_attributes',
-			'price_books',
-			'price_rules',
-
-			// plugixa-purchasing.
-			'suppliers',
-			'purchase_orders',
-			'purchase_order_lines',
-			'bills',
-			'bill_lines',
-			'bill_credits',
-			'bill_credit_lines',
-			'return_orders',
-			'return_order_lines',
-
-			// plugixa-projects.
-			'projects',
-			'project_stages',
-			'milestones',
-			'project_tasks',
-			'project_task_dependencies',
-			'project_task_history',
-			'project_members',
-
 			// plugixa-scheduler.
 			'scheduler_booking_types',
 			'scheduler_booking_type_hosts',

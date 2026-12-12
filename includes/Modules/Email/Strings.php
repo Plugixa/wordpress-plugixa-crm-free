@@ -32,7 +32,6 @@ final class Strings {
 			'bcc'                    => __( 'Bcc', 'plugixa-crm' ),
 			'cc'                     => __( 'Cc', 'plugixa-crm' ),
 			'compose'                => __( 'Compose', 'plugixa-crm' ),
-			'draft'                  => __( 'Draft', 'plugixa-crm' ),
 			'email_body_hint'        => __( 'Formatting is kept when the message is sent.', 'plugixa-crm' ),
 			'email_sent_read_only'   => __( 'This email has been sent and can no longer be edited.', 'plugixa-crm' ),
 			'email_status_archived'  => __( 'Archived', 'plugixa-crm' ),

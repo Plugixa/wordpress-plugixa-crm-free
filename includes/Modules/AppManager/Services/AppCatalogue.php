@@ -78,7 +78,7 @@ final class AppCatalogue {
 
 		// Core first, then the drawers in the order the tabs list them, then each app's own `order`
 		// — which is the order the sidebar teaches.
-		$order = array_flip( AppState::CATEGORIES );
+		$order = array_flip( AppState::categories() );
 
 		usort(
 			$cards,

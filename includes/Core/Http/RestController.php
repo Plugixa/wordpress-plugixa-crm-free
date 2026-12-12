@@ -58,7 +58,7 @@ abstract class RestController extends WP_REST_Controller {
 	 * @param WP_REST_Request $request The request.
 	 */
 	public function can_read( WP_REST_Request $request ): bool|WP_Error {
-		return Capabilities::user_can( 'read', $this->entity_type(), $this->record_for( $request ) )
+		return Capabilities::user_can( 'read', $this->access_entity(), $this->access_record( $request ) )
 			? true
 			: $this->forbidden();
 	}
@@ -71,7 +71,7 @@ abstract class RestController extends WP_REST_Controller {
 	public function can_create( WP_REST_Request $request ): bool|WP_Error {
 		unset( $request );
 
-		return Capabilities::user_can( 'create', $this->entity_type() )
+		return Capabilities::user_can( 'create', $this->access_entity() )
 			? true
 			: $this->forbidden();
 	}
@@ -109,7 +109,7 @@ abstract class RestController extends WP_REST_Controller {
 
 		$record = $this->record_for( $request );
 
-		if ( ! Capabilities::user_can( 'edit', $this->entity_type(), $record ) ) {
+		if ( ! Capabilities::user_can( 'edit', $this->access_entity(), $this->access_entity() === $this->entity_type() ? $record : null ) ) {
 			return $this->forbidden();
 		}
 
@@ -122,9 +122,33 @@ abstract class RestController extends WP_REST_Controller {
 	 * @param WP_REST_Request $request The request.
 	 */
 	public function can_delete( WP_REST_Request $request ): bool|WP_Error {
-		return Capabilities::user_can( 'delete', $this->entity_type(), $this->record_for( $request ) )
+		return Capabilities::user_can( 'delete', $this->access_entity(), $this->access_record( $request ) )
 			? true
 			: $this->forbidden();
+	}
+
+	/**
+	 * The entity whose row of the role decides who may use this controller. Its own, by default.
+	 *
+	 * A controller over something that has no row of its own in the role matrix — no owner column, so
+	 * nothing to scope — must name the entity that governs it. Without one the policy has no rule for the
+	 * slug and passes the bare CRM capability through: every CRM user, whatever their role, could adjust
+	 * stock, open warehouses and rewrite price lists (Linux E2E, 2026-12-11).
+	 */
+	protected function access_entity(): string {
+		return $this->entity_type();
+	}
+
+	/**
+	 * The record the access check judges: the target, unless access is borrowed from another entity —
+	 * a warehouse is not a product, so a product's per-record rule cannot be applied to it.
+	 *
+	 * @param WP_REST_Request $request The request.
+	 *
+	 * @return array<string, mixed>|null
+	 */
+	private function access_record( WP_REST_Request $request ): ?array {
+		return $this->access_entity() === $this->entity_type() ? $this->record_for( $request ) : null;
 	}
 
 	/**
@@ -254,13 +278,17 @@ abstract class RestController extends WP_REST_Controller {
 	 * @param string[]        $search_columns Columns a search matches, e.g. `array( 't.name' )`.
 	 * @param callable|null   $narrow         fn(QueryBuilder, WP_REST_Request): ?WP_Error.
 	 * @param callable|null   $decorate       fn(array $row): array, applied to every row.
+	 * @param callable|null   $decorate_all   fn(array $rows): array, applied to the whole page after
+	 *                                        $decorate — for a decoration that reads related records,
+	 *                                        so it can read them once for the page instead of per row.
 	 */
 	protected function paged_list(
 		WP_REST_Request $request,
 		Repository $repository,
 		array $search_columns = array(),
 		?callable $narrow = null,
-		?callable $decorate = null
+		?callable $decorate = null,
+		?callable $decorate_all = null
 	): WP_REST_Response|WP_Error {
 		$args  = $this->list_args( $request );
 		$query = $repository->query();
@@ -299,6 +327,10 @@ abstract class RestController extends WP_REST_Controller {
 
 		if ( null !== $decorate ) {
 			$rows = array_map( $decorate, $rows );
+		}
+
+		if ( null !== $decorate_all ) {
+			$rows = array_values( $decorate_all( $rows ) );
 		}
 
 		return $this->ok(

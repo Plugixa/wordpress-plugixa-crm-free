@@ -360,7 +360,7 @@ final class ModuleRegistry {
 			'id'        => $id,
 			// Reading order inside a category. Everything unranked lands after everything ranked.
 			'order'     => (int) ( $descriptor['order'] ?? 100 ),
-			'category'  => in_array( $category, AppState::CATEGORIES, true ) ? $category : 'tools',
+			'category'  => in_array( $category, AppState::categories(), true ) ? $category : 'tools',
 			'core'      => (bool) ( $descriptor['core'] ?? false ),
 			'deps'      => $strings( $descriptor['deps'] ?? array() ),
 			'deps_any'  => $strings( $descriptor['deps_any'] ?? array() ),

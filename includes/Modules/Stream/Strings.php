@@ -35,7 +35,6 @@ final class Strings {
 			'lead'                 => __( 'Lead', 'plugixa-crm' ),
 			'meeting'              => __( 'Meeting', 'plugixa-crm' ),
 			'no_recent_activity'   => __( 'Nothing has happened yet.', 'plugixa-crm' ),
-			'opportunity'          => __( 'Opportunity', 'plugixa-crm' ),
 			'post'                 => __( 'Post', 'plugixa-crm' ),
 			'recent_activity'      => __( 'Recent activity', 'plugixa-crm' ),
 			'someone'              => __( 'Someone', 'plugixa-crm' ),
